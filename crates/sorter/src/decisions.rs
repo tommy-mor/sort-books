@@ -42,6 +42,8 @@ pub struct Judged {
 pub struct BatchResult {
     pub judged: Vec<Judged>,
     pub refused: usize,
+    /// Pairs the provider's content filter would not accept at all.
+    pub blocked: Vec<(u32, u32)>,
     pub cost: f64,
     pub input_tokens: u64,
     pub requests: u32,
@@ -50,6 +52,9 @@ pub struct BatchResult {
 enum Failure {
     /// Too large for the model/endpoint: split the batch and retry halves.
     TooLarge(String),
+    /// The provider's content filter rejected the whole request because of
+    /// something in it. Bisect to find the offending pair and drop only that.
+    Blocked,
     Fatal(String),
 }
 
@@ -78,7 +83,8 @@ impl Client {
     }
 
     /// Judge a batch of pairs, splitting it if the server says it is too
-    /// big. Refused or unanswered pairs are counted, not fatal.
+    /// big or its content filter blocks it. Refused, unanswered and
+    /// blocked pairs are reported, not fatal.
     pub async fn judge(&self, items: &[String], pairs: Vec<(u32, u32)>) -> Result<BatchResult, String> {
         let mut out = BatchResult::default();
         let mut stack = vec![pairs];
@@ -94,6 +100,12 @@ impl Client {
                     stack.push(batch[mid..].to_vec());
                     stack.push(batch[..mid].to_vec());
                 }
+                Err(Failure::Blocked) if batch.len() > 1 => {
+                    let mid = batch.len() / 2;
+                    stack.push(batch[mid..].to_vec());
+                    stack.push(batch[..mid].to_vec());
+                }
+                Err(Failure::Blocked) => out.blocked.push(batch[0]),
                 Err(Failure::TooLarge(why)) | Err(Failure::Fatal(why)) => return Err(why),
             }
         }
@@ -153,6 +165,9 @@ impl Client {
                         let brief: String = text.chars().take(400).collect();
                         let code = status.as_u16();
                         let lower = text.to_lowercase();
+                        if code == 400 && (lower.contains("prohibited_content") || lower.contains("input blocked")) {
+                            return Err(Failure::Blocked);
+                        }
                         if code == 413
                             || (code == 400
                                 && (lower.contains("token") || lower.contains("too large") || lower.contains("context")))

@@ -81,7 +81,7 @@
       <button id="reset">reset zoom</button>
     </div>
     <div class="plot"><canvas id="grid"></canvas></div>
-    <div class="legend"><span>column sentence preferred</span><span class="ramp"></span><span>row sentence preferred</span><span>· white = just judged · scroll to zoom, drag to pan</span></div>
+    <div class="legend"><span>column preferred</span><span class="ramp"></span><span>row preferred</span><span>· white = just judged · scroll to zoom, drag to pan</span></div>
   </section>
   <section>
     <div class="head">
@@ -113,6 +113,7 @@ const $ = id => document.getElementById(id);
 const fail = e => { $('err').style.display = 'block'; $('err').textContent = String(e && e.message || e); console.error(e); };
 const fmt = x => Math.round(x).toLocaleString();
 const text = i => (labels[i] ? `<b>${esc(labels[i])}</b> ` : '') + esc(items[i]);
+const unit = () => labels.length ? 'verse' : 'sentence';
 const esc = s => s.replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
 
 let viz, items = [], labels = [], n = 0, runName = '', offset = 0, cursor = 0, playing = true, follow = false;
@@ -122,7 +123,8 @@ const gridC = $('grid'), seriesC = $('series'), tip = $('tip');
 async function loadRun(name) {
   runName = name;
   const meta = await (await fetch(`runs/${name}/meta.json`)).json();
-  items = meta.items; labels = meta.labels || []; n = items.length; offset = 0; cursor = 0; playing = true; listKey = '';
+  items = meta.items; labels = meta.labels || []; n = items.length;
+  $('series-title').textContent = `Rank of every ${unit()} as votes arrive`; $('y-rank').click(); offset = 0; cursor = 0; playing = true; listKey = '';
   $('subtitle').textContent = `${meta.book.split('/').pop()} · ${fmt(n)} ${labels.length ? 'verses' : 'sentences'} · ${meta.model} · “${meta.prompt}”`;
   if (viz) viz.free();
   viz = new Viz(gridC, seriesC, n, Math.max(1, Math.round(n / 16)));
@@ -222,7 +224,7 @@ function toggle(a, b, fn) {
 toggle('ord-rank', 'ord-book', on => viz && viz.set_rank_order(on));
 toggle('y-score', 'y-rank', on => {
   if (viz) viz.set_score_mode(on);
-  $('series-title').textContent = on ? 'Score of every sentence as votes arrive (log scale)' : 'Rank of every sentence as votes arrive';
+  $('series-title').textContent = `${on ? 'Score' : 'Rank'} of every ${unit()} as votes arrive${on ? ' (log scale)' : ''}`;
 });
 $('reset').onclick = () => viz && viz.grid_reset();
 

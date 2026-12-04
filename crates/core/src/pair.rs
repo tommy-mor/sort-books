@@ -33,7 +33,10 @@ const TRIES: usize = 12;
 /// Deal one round of disjoint, never-voted pairs. `window` is the
 /// maximum rank distance for non-bridging pairs. Returned pairs are in
 /// random left/right orientation (so the judge sees no position signal).
-pub fn deal_round(ranker: &Ranker, window: usize, rng: &mut Rng) -> Vec<(u32, u32)> {
+///
+/// `excluded[i]` (when the slice is non-empty) keeps item `i` out of the
+/// round entirely — for items the judge refuses to look at.
+pub fn deal_round(ranker: &Ranker, window: usize, excluded: &[bool], rng: &mut Rng) -> Vec<(u32, u32)> {
     let n = ranker.n();
     if n < 2 {
         return Vec::new();
@@ -52,7 +55,8 @@ pub fn deal_round(ranker: &Ranker, window: usize, rng: &mut Rng) -> Vec<(u32, u3
     rng.shuffle(&mut queue);
     queue.sort_by_key(|&i| degree[i as usize]);
 
-    let mut matched = vec![false; n];
+    // An excluded item is simply never free.
+    let mut matched: Vec<bool> = (0..n).map(|i| excluded.get(i).copied().unwrap_or(false)).collect();
     let mut pairs = Vec::with_capacity(n / 2);
     let mut take = |a: u32, b: u32, matched: &mut Vec<bool>, rng: &mut Rng| {
         matched[a as usize] = true;
@@ -143,7 +147,7 @@ mod tests {
         let mut comps = Vec::new();
         for round in 0..rounds {
             let w = window_for_round(n, round, 0.65, 8);
-            let pairs = deal_round(&r, w, &mut rng);
+            let pairs = deal_round(&r, w, &[], &mut rng);
             let mut seen = HashSet::new();
             for &(a, b) in &pairs {
                 assert!(a != b);
@@ -182,6 +186,17 @@ mod tests {
     fn stops_when_every_pair_is_voted() {
         let (r, _) = play(6, 20);
         assert_eq!(r.pair_count(), 15);
-        assert!(deal_round(&r, 5, &mut Rng::new(3)).is_empty());
+        assert!(deal_round(&r, 5, &[], &mut Rng::new(3)).is_empty());
+    }
+
+    #[test]
+    fn excluded_items_are_never_dealt() {
+        let r = Ranker::new(10);
+        let mut excluded = vec![false; 10];
+        excluded[3] = true;
+        excluded[7] = true;
+        let pairs = deal_round(&r, 9, &excluded, &mut Rng::new(5));
+        assert_eq!(pairs.len(), 4);
+        assert!(pairs.iter().all(|&(a, b)| ![a, b].contains(&3) && ![a, b].contains(&7)));
     }
 }

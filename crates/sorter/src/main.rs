@@ -262,6 +262,11 @@ async fn run(
         eprintln!("resuming at round {first_round} with {} votes", ranker.pair_count());
     }
 
+    // Items the provider's content filter keeps rejecting. A request is
+    // blocked as a whole, so finding one costs a bisection; after two
+    // blocked pairs an item sits out the rest of the run.
+    let mut blocked_count = vec![0u8; n];
+    let mut excluded = vec![false; n];
     let sem = Arc::new(tokio::sync::Semaphore::new(concurrency.max(1)));
     let (mut cost, mut tokens, mut requests) = (0.0f64, 0u64, 0u32);
     let started = Instant::now();
@@ -270,7 +275,7 @@ async fn run(
     for round in first_round..rounds {
         let window = pair::window_for_round(n, round, shrink, min_window);
         let mut rng = Rng::new(seed.wrapping_mul(1_000_003).wrapping_add(round as u64));
-        let pairs = pair::deal_round(&ranker, window, &mut rng);
+        let pairs = pair::deal_round(&ranker, window, &excluded, &mut rng);
         if pairs.is_empty() {
             eprintln!("every pair has been judged; nothing left to deal");
             break;
@@ -287,7 +292,7 @@ async fn run(
                 client.judge(&items, batch).await
             }));
         }
-        let mut refused = 0;
+        let (mut refused, mut blocked_pairs) = (0, 0);
         while let Some(joined) = flying.next().await {
             let res = joined.map_err(|e| format!("judge task: {e}"))??;
             let mut bytes = Vec::with_capacity(res.judged.len() * votelog::RECORD);
@@ -299,6 +304,13 @@ async fn run(
             // One write per landed request: the visualizer tails this file.
             log.write_all(&bytes).and_then(|_| log.flush()).map_err(|e| format!("append votes: {e}"))?;
             refused += res.refused;
+            for (a, b) in res.blocked {
+                blocked_pairs += 1;
+                for i in [a as usize, b as usize] {
+                    blocked_count[i] = blocked_count[i].saturating_add(1);
+                    excluded[i] = blocked_count[i] >= 2;
+                }
+            }
             cost += res.cost;
             tokens += res.input_tokens;
             requests += res.requests;
@@ -324,7 +336,10 @@ async fn run(
             judged_in.as_secs_f64(),
             ranker.pair_count(),
             if components == 1 { "" } else { "s" },
-            if refused > 0 { format!("  ({refused} refused)") } else { String::new() },
+            match (refused, blocked_pairs) {
+                (0, 0) => String::new(),
+                (r, b) => format!("  ({r} refused, {b} blocked by the provider)"),
+            },
         );
         let best = prev_order[0] as usize;
         eprintln!("          #1: {} {}", meta.label(best), clip(&items[best], 110));
@@ -347,6 +362,10 @@ async fn run(
         ranker.pair_count(),
         started.elapsed().as_secs_f64()
     );
+    let sat_out = excluded.iter().filter(|&&x| x).count();
+    if sat_out > 0 {
+        eprintln!("{sat_out} items were excluded after the provider's content filter blocked them twice");
+    }
     write_ranking(&dir, &meta, &ranker)?;
     Ok(())
 }
@@ -372,7 +391,7 @@ fn top(dir: &Path, k: usize) -> Result<(), String> {
     let order = ranker.order();
     let (_, components) = ranker.components();
     println!(
-        "{} — {:?} — {} sentences, {} votes, {rounds} rounds, {components} component(s)\n",
+        "{} — {:?} — {} items, {} votes, {rounds} rounds, {components} component(s)\n",
         meta.model,
         meta.prompt,
         n,
@@ -391,6 +410,13 @@ fn top(dir: &Path, k: usize) -> Result<(), String> {
     }
     for p in n.saturating_sub(k).max(k.min(n))..n {
         show(p);
+    }
+    let unjudged: Vec<usize> = (0..n).filter(|&i| ranker.degree()[i] == 0).collect();
+    if !unjudged.is_empty() {
+        println!("\n{} items have no votes (blocked by the provider, or not reached yet); their rank is meaningless:", unjudged.len());
+        for &i in unjudged.iter().take(40) {
+            println!("       {} {}", meta.label(i), clip(&meta.items[i], 120));
+        }
     }
     summarize(&meta, &order);
     Ok(())
@@ -458,7 +484,13 @@ async fn serve(port: u16) -> Result<(), String> {
     let app = axum::Router::new()
         .route("/api/runs", axum::routing::get(list_runs))
         .nest_service("/runs", ServeDir::new("runs"))
-        .fallback_service(ServeDir::new("web"));
+        .fallback_service(ServeDir::new("web"))
+        // Always revalidate: without this browsers keep running a stale
+        // wasm build (and stale run data) from their heuristic cache.
+        .layer(tower_http::set_header::SetResponseHeaderLayer::overriding(
+            axum::http::header::CACHE_CONTROL,
+            axum::http::HeaderValue::from_static("no-cache"),
+        ));
     let listener = tokio::net::TcpListener::bind(("127.0.0.1", port)).await.map_err(|e| format!("bind :{port}: {e}"))?;
     eprintln!("http://localhost:{port}");
     axum::serve(listener, app).await.map_err(|e| e.to_string())
