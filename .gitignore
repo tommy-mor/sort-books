@@ -1,0 +1,7 @@
+target/
+.env
+web/pkg/
+# No book data in git: not the source texts, and not runs (their meta,
+# rankings and logs quote the text). Both are reproduced locally.
+books/
+runs/
