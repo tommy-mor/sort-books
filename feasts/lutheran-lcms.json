@@ -1,0 +1,229 @@
+{
+  "slug": "lutheran-lcms",
+  "denomination": "The Lutheran Church-Missouri Synod",
+  "family": "Lutheran",
+  "authority": {
+    "document": "Lutheran Service Book",
+    "issuer": "The Lutheran Church-Missouri Synod (Commission on Worship); Concordia Publishing House",
+    "year": 2006,
+    "url": "https://blog.cph.org/read/church-year/feasts-festivals",
+    "section": "The Church Year, pp. x-xiii: 'Sundays and Seasons' (p. x), 'Feasts and Festivals' (p. xi, with boldface 'principal feasts of Christ'), 'Commemorations' (pp. xii-xiii)"
+  },
+  "binding": "customary",
+  "notes": "I could not read LSB itself. The Feasts and Festivals list and which entries are boldface were taken from Concordia Publishing House's (the LSB publisher's) reproduction of LSB p. xi (URL above; boldface read from the page markup). The governing footnote - 'observances listed in boldface are principal feasts of Christ and are normally observed when they occur on a Sunday' - is quoted that way by a secondary source (Gottesdienst 'Gottesblog', 2011); the CPH page gives only its first half. That footnote is the only precedence rule found: boldface feasts normally displace a Sunday (rank 1 above Sunday), the other feasts and festivals do not (rank 3). Commemorations (LSB xii-xiii) have no assigned propers and are set apart in their own calendar (CPH blog quoting LSB Companion to the Services), hence rank 4. NOT included because not verified: the contents of LSB's 'Sundays and Seasons' section (Christmas, Epiphany, Holy Week, Easter, Ascension, Pentecost, Trinity etc.) and any rule ranking those days against the boldface feasts - so this file says nothing about Christmas/Easter. LSB does not rank feasts within a tier. Reformation Day is not boldface on p. xi (its common observance on the last Sunday of October is a separate custom, not verified here). The official lcms.org page for this list (lcms.org/worship/church-year/feasts-and-festivals) returned 404 in Dec 2026.",
+  "tiers": [
+    {
+      "rank": 1,
+      "tier_name": "Principal feasts of Christ (boldface in 'Feasts and Festivals'; normally observed when they occur on a Sunday)",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Eve of the Circumcision and Name of Jesus",
+          "canonical": "Eve of the Holy Name of Jesus",
+          "date": "December 31"
+        },
+        {
+          "name": "Circumcision and Name of Jesus",
+          "canonical": "Holy Name of Jesus",
+          "date": "January 1"
+        },
+        {
+          "name": "The Purification of Mary and the Presentation of Our Lord",
+          "canonical": "Presentation of the Lord",
+          "date": "February 2"
+        },
+        {
+          "name": "The Annunciation of Our Lord",
+          "canonical": "Annunciation",
+          "date": "March 25"
+        },
+        {
+          "name": "The Visitation",
+          "canonical": "Visitation of Mary",
+          "date": "May 31 (three-year lectionary) / July 2 (one-year lectionary)"
+        },
+        {
+          "name": "The Nativity of St. John the Baptist",
+          "canonical": "Nativity of St John the Baptist",
+          "date": "June 24"
+        },
+        {
+          "name": "St. Michael and All Angels",
+          "canonical": "St Michael and All Angels / Archangels",
+          "date": "September 29"
+        },
+        {
+          "name": "All Saints' Day",
+          "canonical": "All Saints",
+          "date": "November 1"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "tier_name": "Sundays",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Sundays",
+          "canonical": "Sunday (ordinary)",
+          "date": "movable (weekly)"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "tier_name": "Other Feasts and Festivals",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "St. Andrew, Apostle",
+          "canonical": "St Andrew",
+          "date": "November 30"
+        },
+        {
+          "name": "St. Thomas, Apostle",
+          "canonical": "St Thomas the Apostle",
+          "date": "December 21"
+        },
+        {
+          "name": "St. Stephen, Martyr",
+          "canonical": "St Stephen",
+          "date": "December 26"
+        },
+        {
+          "name": "St. John, Apostle and Evangelist",
+          "canonical": "St John the Evangelist",
+          "date": "December 27"
+        },
+        {
+          "name": "The Holy Innocents, Martyrs",
+          "canonical": "Holy Innocents",
+          "date": "December 28"
+        },
+        {
+          "name": "New Year's Eve",
+          "canonical": "New Year's Eve",
+          "date": "December 31"
+        },
+        {
+          "name": "The Confession of St. Peter",
+          "canonical": "Confession of St Peter",
+          "date": "January 18"
+        },
+        {
+          "name": "St. Timothy, Pastor and Confessor",
+          "canonical": "St Timothy",
+          "date": "January 24"
+        },
+        {
+          "name": "The Conversion of St. Paul",
+          "canonical": "Conversion of St Paul",
+          "date": "January 25"
+        },
+        {
+          "name": "St. Titus, Pastor and Confessor",
+          "canonical": "St Titus",
+          "date": "January 26"
+        },
+        {
+          "name": "St. Matthias, Apostle",
+          "canonical": "St Matthias",
+          "date": "February 24"
+        },
+        {
+          "name": "St. Joseph, Guardian of Jesus",
+          "canonical": "St Joseph",
+          "date": "March 19"
+        },
+        {
+          "name": "St. Mark, Evangelist",
+          "canonical": "St Mark",
+          "date": "April 25"
+        },
+        {
+          "name": "St. Philip and St. James, Apostles",
+          "canonical": "Sts Philip and James",
+          "date": "May 1"
+        },
+        {
+          "name": "St. Barnabas, Apostle",
+          "canonical": "St Barnabas",
+          "date": "June 11"
+        },
+        {
+          "name": "St. Peter and St. Paul, Apostles",
+          "canonical": "Sts Peter and Paul",
+          "date": "June 29"
+        },
+        {
+          "name": "St. Mary Magdalene",
+          "canonical": "St Mary Magdalene",
+          "date": "July 22"
+        },
+        {
+          "name": "St. James the Elder, Apostle",
+          "canonical": "St James the Greater",
+          "date": "July 25"
+        },
+        {
+          "name": "St. Mary, Mother of Our Lord",
+          "canonical": "Assumption / Dormition of Mary",
+          "date": "August 15"
+        },
+        {
+          "name": "St. Bartholomew, Apostle",
+          "canonical": "St Bartholomew",
+          "date": "August 24"
+        },
+        {
+          "name": "The Martyrdom of St. John the Baptist",
+          "canonical": "Beheading of John the Baptist",
+          "date": "August 29"
+        },
+        {
+          "name": "Holy Cross Day",
+          "canonical": "Exaltation of the Holy Cross",
+          "date": "September 14"
+        },
+        {
+          "name": "St. Matthew, Apostle and Evangelist",
+          "canonical": "St Matthew",
+          "date": "September 21"
+        },
+        {
+          "name": "St. Luke, Evangelist",
+          "canonical": "St Luke",
+          "date": "October 18"
+        },
+        {
+          "name": "St. James of Jerusalem, Brother of Jesus and Martyr",
+          "canonical": "St James of Jerusalem",
+          "date": "October 23"
+        },
+        {
+          "name": "St. Simon and St. Jude, Apostles",
+          "canonical": "Sts Simon and Jude",
+          "date": "October 28"
+        },
+        {
+          "name": "Reformation Day",
+          "canonical": "Reformation Day",
+          "date": "October 31"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "tier_name": "Commemorations",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Commemorations",
+          "canonical": "Commemorations",
+          "date": "various"
+        }
+      ]
+    }
+  ]
+}

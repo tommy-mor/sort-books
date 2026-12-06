@@ -1,0 +1,268 @@
+{
+  "slug": "lutheran-elca",
+  "denomination": "Evangelical Lutheran Church in America",
+  "family": "Lutheran",
+  "authority": {
+    "document": "Evangelical Lutheran Worship",
+    "issuer": "Evangelical Lutheran Church in America (with Evangelical Lutheran Church in Canada); Augsburg Fortress",
+    "year": 2006,
+    "url": "https://cdn.elca.org/cdn/wp-content/uploads/YearB_26-27.pdf",
+    "section": "Church Year calendar: 'Sundays and Principal Festivals', 'Lesser Festivals and Commemorations'; precedence rubrics in the Leaders Desk Edition, pp. 10-12"
+  },
+  "binding": "customary",
+  "notes": "I could not read ELW itself. Verified from the ELCA's official 'The Church Year and Lectionary: Year B 2026-27' PDF (which states it follows ELW 2006): the three categories (principal festivals and observances; lesser festivals; commemorations), the wording of the principal list ('Nativity of Our Lord and the Epiphany of Our Lord; Ash Wednesday and the days of Holy Week; the Three Days of Maundy Thursday, Good Friday, and the Resurrection of Our Lord; the Sundays of Easter, the Ascension of Our Lord, and the Day of Pentecost; and The Holy Trinity'), and every lesser festival name (printed there in small capitals). That document also says 'All Sundays of the year are festivals of our Lord Jesus Christ' and Sunday 'is the primary Christian festival' - ELW does not rank Sundays below the principal festivals, so use rank 1 vs rank 4 pairs with caution. NOT verified from a primary source: the split of lesser festivals into ranks 2, 3 and 5. It rests on two secondary reports of the ELW Leaders Desk Edition p. 12 rubric - a Southern Ohio Synod (ELCA) worship-planning document and Augsburg Fortress's Prelude Music Planner blog (2012) - which say that Sunday in general takes precedence over lesser festivals, that Name of Jesus, Presentation of Our Lord, Reformation Day and All Saints Day are observed when they fall on a Sunday, and (synod document only) that John the Baptist, Peter and Paul, Mary Mother of Our Lord, Holy Cross Day and Michael and All Angels 'may replace' the Sunday. No ordering within tiers. Dates of lesser festivals are the fixed calendar dates (some are transferred in the 2026-27 PDF). Baptism of Our Lord, Transfiguration of Our Lord and Christ the King are Sundays in the calendar; the PDF's introduction does not name them among the principal festivals, so they are not listed. 'Day of Thanksgiving' appears in the PDF but not in small capitals and is omitted.",
+  "tiers": [
+    {
+      "rank": 1,
+      "tier_name": "Principal Festivals and observances",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Nativity of Our Lord",
+          "canonical": "Christmas",
+          "date": "December 25"
+        },
+        {
+          "name": "Epiphany of Our Lord",
+          "canonical": "Epiphany",
+          "date": "January 6"
+        },
+        {
+          "name": "Ash Wednesday",
+          "canonical": "Ash Wednesday",
+          "date": "movable"
+        },
+        {
+          "name": "The days of Holy Week",
+          "canonical": "Weekday of Holy Week",
+          "date": "movable"
+        },
+        {
+          "name": "Maundy Thursday",
+          "canonical": "Maundy Thursday",
+          "date": "movable"
+        },
+        {
+          "name": "Good Friday",
+          "canonical": "Good Friday",
+          "date": "movable"
+        },
+        {
+          "name": "Resurrection of Our Lord",
+          "canonical": "Easter",
+          "date": "movable"
+        },
+        {
+          "name": "The Sundays of Easter",
+          "canonical": "Sunday of Easter season",
+          "date": "movable"
+        },
+        {
+          "name": "Ascension of Our Lord",
+          "canonical": "Ascension",
+          "date": "movable"
+        },
+        {
+          "name": "Day of Pentecost",
+          "canonical": "Pentecost",
+          "date": "movable"
+        },
+        {
+          "name": "The Holy Trinity",
+          "canonical": "Trinity Sunday",
+          "date": "movable"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "tier_name": "Lesser Festivals observed when they fall on a Sunday",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Name of Jesus",
+          "canonical": "Holy Name of Jesus",
+          "date": "January 1"
+        },
+        {
+          "name": "Presentation of Our Lord",
+          "canonical": "Presentation of the Lord",
+          "date": "February 2"
+        },
+        {
+          "name": "Reformation Day",
+          "canonical": "Reformation Day",
+          "date": "October 31"
+        },
+        {
+          "name": "All Saints Day",
+          "canonical": "All Saints",
+          "date": "November 1"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "tier_name": "Lesser Festivals that may replace the Sunday",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "John the Baptist",
+          "canonical": "Nativity of St John the Baptist",
+          "date": "June 24"
+        },
+        {
+          "name": "Peter and Paul, Apostles",
+          "canonical": "Sts Peter and Paul",
+          "date": "June 29"
+        },
+        {
+          "name": "Mary, Mother of Our Lord",
+          "canonical": "Assumption / Dormition of Mary",
+          "date": "August 15"
+        },
+        {
+          "name": "Holy Cross Day",
+          "canonical": "Exaltation of the Holy Cross",
+          "date": "September 14"
+        },
+        {
+          "name": "Michael and All Angels",
+          "canonical": "St Michael and All Angels / Archangels",
+          "date": "September 29"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "tier_name": "Sundays",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Sundays (outside the principal festivals)",
+          "canonical": "Sunday (ordinary)",
+          "date": "movable (weekly)"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "tier_name": "Other Lesser Festivals",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Andrew, Apostle",
+          "canonical": "St Andrew",
+          "date": "November 30"
+        },
+        {
+          "name": "Stephen, Deacon and Martyr",
+          "canonical": "St Stephen",
+          "date": "December 26"
+        },
+        {
+          "name": "John, Apostle and Evangelist",
+          "canonical": "St John the Evangelist",
+          "date": "December 27"
+        },
+        {
+          "name": "The Holy Innocents, Martyrs",
+          "canonical": "Holy Innocents",
+          "date": "December 28"
+        },
+        {
+          "name": "Confession of Peter",
+          "canonical": "Confession of St Peter",
+          "date": "January 18"
+        },
+        {
+          "name": "Conversion of Paul",
+          "canonical": "Conversion of St Paul",
+          "date": "January 25"
+        },
+        {
+          "name": "Joseph, Guardian of Jesus",
+          "canonical": "St Joseph",
+          "date": "March 19"
+        },
+        {
+          "name": "Annunciation of Our Lord",
+          "canonical": "Annunciation",
+          "date": "March 25"
+        },
+        {
+          "name": "Mark, Evangelist",
+          "canonical": "St Mark",
+          "date": "April 25"
+        },
+        {
+          "name": "Philip and James, Apostles",
+          "canonical": "Sts Philip and James",
+          "date": "May 1"
+        },
+        {
+          "name": "Matthias, Apostle",
+          "canonical": "St Matthias",
+          "date": "May 14"
+        },
+        {
+          "name": "Visit of Mary to Elizabeth",
+          "canonical": "Visitation of Mary",
+          "date": "May 31"
+        },
+        {
+          "name": "Barnabas, Apostle",
+          "canonical": "St Barnabas",
+          "date": "June 11"
+        },
+        {
+          "name": "Thomas, Apostle",
+          "canonical": "St Thomas the Apostle",
+          "date": "July 3"
+        },
+        {
+          "name": "Mary Magdalene, Apostle",
+          "canonical": "St Mary Magdalene",
+          "date": "July 22"
+        },
+        {
+          "name": "James, Apostle",
+          "canonical": "St James the Greater",
+          "date": "July 25"
+        },
+        {
+          "name": "Bartholomew, Apostle",
+          "canonical": "St Bartholomew",
+          "date": "August 24"
+        },
+        {
+          "name": "Matthew, Apostle and Evangelist",
+          "canonical": "St Matthew",
+          "date": "September 21"
+        },
+        {
+          "name": "Luke, Evangelist",
+          "canonical": "St Luke",
+          "date": "October 18"
+        },
+        {
+          "name": "Simon and Jude, Apostles",
+          "canonical": "Sts Simon and Jude",
+          "date": "October 28"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "tier_name": "Commemorations",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Commemorations",
+          "canonical": "Commemorations",
+          "date": "various"
+        }
+      ]
+    }
+  ]
+}

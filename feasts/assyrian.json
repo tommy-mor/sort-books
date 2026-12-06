@@ -1,0 +1,75 @@
+{
+  "slug": "assyrian",
+  "denomination": "Assyrian Church of the East",
+  "family": "Church of the East",
+  "authority": {
+    "document": "'Assyrian Church of the East' information booklet for the Episcopal Consecration celebratory dinner (26 May 2019), section 'Holy Feast Days'",
+    "issuer": "Assyrian Church of the East, Archdiocese of Australia, New Zealand and Lebanon",
+    "year": 2019,
+    "url": "https://news.assyrianchurch.org/wp-content/uploads/2019/06/Microsoft-Word-Assyrian-Church-of-the-East.docx.pdf",
+    "section": "Holy Feast Days (p. 20): 'The primary Holy Feast Days of the church are 7 in number'"
+  },
+  "binding": "customary",
+  "notes": "Tier 1 is the official list of seven primary feast days, in the source's order (Epiphany first, Nativity last - roughly civil-calendar order, not a ranking). The source gives no dates; dates are from the Archdiocese's lectionary page (assyrianchurch.org.au/lections: Epiphany 6 Jan, Transfiguration 6 Aug, Holy Cross 13 Sep, Nativity 25 Dec). The term 'Maranaya' was not found verbatim in an official page read here, but Rev. Tower Andrious, 'The Ecclesiastical Liturgical Year for the Church of the East' (bethkokheh.assyrianchurch.org, read via web.archive.org), states that the word 'Feast' (eda) 'is usually confined by the East Syrians to the Feasts of our Lord', whereas dukhrana (memorial) is used for the mother of Christ, saints and the departed; tier 2 reflects that distinction with two memorials named in those sources. No source read ranks the seven among themselves (Wikipedia's East Syriac section calls the Resurrection the greatest feast, but that describes East Syriac/Syro-Malabar usage and was not confirmed in an Assyrian source).",
+  "tiers": [
+    {
+      "rank": 1,
+      "tier_name": "The seven primary Holy Feast Days (feasts of our Lord)",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Feast of the Blessed Epiphany",
+          "canonical": "Epiphany",
+          "date": "January 6"
+        },
+        {
+          "name": "Feast of the Resurrection of our Lord and Saviour Jesus Christ (Holy Easter)",
+          "canonical": "Easter",
+          "date": "movable (Sunday)"
+        },
+        {
+          "name": "Feast of the Ascension of our Lord and Saviour Jesus Christ",
+          "canonical": "Ascension",
+          "date": "40th day after Easter (Thursday)"
+        },
+        {
+          "name": "Feast of Pentecost",
+          "canonical": "Pentecost",
+          "date": "50th day after Easter (Sunday)"
+        },
+        {
+          "name": "Feast of the Transfiguration of [our] Lord and Saviour Jesus Christ",
+          "canonical": "Transfiguration",
+          "date": "August 6"
+        },
+        {
+          "name": "Festival of the Cross",
+          "canonical": "Exaltation of the Cross",
+          "date": "September 13"
+        },
+        {
+          "name": "Feast of the Nativity of our Lord and Saviour Jesus Christ (Holy Christmas)",
+          "canonical": "Christmas",
+          "date": "December 25"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "tier_name": "Memorials (dukhrane) of saints",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Commemoration of St. George",
+          "canonical": "St George",
+          "date": "April 24"
+        },
+        {
+          "name": "Memorial of the martyr Stephen",
+          "canonical": "St Stephen",
+          "date": "4th Friday after Epiphany"
+        }
+      ]
+    }
+  ]
+}

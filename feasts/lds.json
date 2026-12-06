@@ -1,0 +1,47 @@
+{
+  "slug": "lds",
+  "denomination": "The Church of Jesus Christ of Latter-day Saints",
+  "family": "Restorationist",
+  "authority": {
+    "document": "General Handbook: Serving in The Church of Jesus Christ of Latter-day Saints",
+    "issuer": "The Church of Jesus Christ of Latter-day Saints (First Presidency and Quorum of the Twelve)",
+    "year": 2026,
+    "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/29-meetings-in-the-church?lang=eng",
+    "section": "29.2.9, Easter and Christmas",
+    "quote": "On Easter Sunday, sacrament meeting is the only meeting held. The same is true when Christmas Day falls on a Sunday. When Christmas falls on another day of the week, sacrament meeting is the only meeting held on a Sunday near Christmas—usually the Sunday before—as determined by the stake presidency."
+  },
+  "binding": "normative",
+  "notes": "Quote verified from the online General Handbook as it stood in December 2026 (the handbook is continuously revised; year is the access year). This is the only official text found that singles out feasts, and it is administrative: it gives Easter Sunday and Christmas a special Sunday schedule but does NOT state a rank between them, nor rank them against the ordinary Sabbath. TIERING CAVEAT: tier 1 (the weekly Sabbath/sacrament meeting) above tier 2 is my structural reading (Christmas is observed by moving it to a Sunday sacrament meeting; the Sabbath is a scriptural commandment in LDS doctrine, D&C 59, not checked here), not a quoted ranking; Easter and Christmas are unordered. The same section allows Area Presidencies to authorize sacrament-meeting-only Sundays for culturally significant non-Christian holidays. Per news reports found by search (not opened): First Presidency letters of 2023-2024 instituted the Easter/Christmas single-meeting pattern, and a January 2026 letter extended a one-hour sacrament meeting to Palm Sunday; Palm Sunday is therefore not listed. General conference (April and October) is a major semi-annual gathering but not a feast. Nothing is rejected.",
+  "tiers": [
+    {
+      "rank": 1,
+      "tier_name": "The Sabbath day (weekly sacrament meeting)",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Sunday / the Sabbath",
+          "canonical": "Sunday (ordinary)",
+          "date": "every Sunday (first day of the week)"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "tier_name": "Sundays given a special Christ-centred sacrament-meeting-only observance",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Easter Sunday",
+          "canonical": "Easter",
+          "date": "movable (Western date)"
+        },
+        {
+          "name": "Christmas",
+          "canonical": "Christmas",
+          "date": "December 25 (observed in church on that day if a Sunday, otherwise on a Sunday near it)"
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,168 @@
+{
+  "slug": "moravian",
+  "denomination": "Moravian Church (Unitas Fratrum), North American provinces",
+  "family": "Moravian",
+  "authority": {
+    "document": "The Moravian Church Year (list of festivals and memorial days)",
+    "issuer": "Moravian Archives, Winston-Salem (Moravian Church in America, Southern Province)",
+    "year": 2026,
+    "url": "https://moravianarchives.org/using-the-archives/user-resources/the-church-year-moravian-style/",
+    "section": "'A typical year of observances'"
+  },
+  "binding": "none",
+  "notes": "NO OFFICIAL RANKED ORDERING WAS FOUND for the Moravian Church. This file is a single unranked tier so that it yields no pairwise comparisons; it exists to record the negative result and the observance list. The list is the Moravian Archives' description of 'a typical year of observances' (festivals of the wider church plus Moravian Memorial Days); the historical choir Covenant Days on that page are omitted. 'year' is the access year - the page is undated. The official provincial lectionary calendar (moravian.org, 'Sundays & Special Days', 2024 cycle B PDF) likewise lists Sundays alongside 'John Hus Festival' (July 6), 'August Thirteenth Festival' (Aug 13) and 'Chief Elder Festival' (Nov 13) with no classes or precedence rules. I did not consult the Moravian Book of Worship (1995), the Church Order of the Unitas Fratrum, or the Daily Texts front matter, so I cannot rule out a ranking there.",
+  "tiers": [
+    {
+      "rank": 1,
+      "tier_name": "Festivals and Memorial Days (unranked)",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "New Year's Day",
+          "canonical": "New Year's Day",
+          "date": "January 1"
+        },
+        {
+          "name": "Epiphany and missions festival",
+          "canonical": "Epiphany",
+          "date": "January 6"
+        },
+        {
+          "name": "Presentation of Christ in the Temple",
+          "canonical": "Presentation of the Lord",
+          "date": "February 2"
+        },
+        {
+          "name": "Ash Wednesday, beginning Lent",
+          "canonical": "Ash Wednesday",
+          "date": "movable"
+        },
+        {
+          "name": "Commemoration of the founding of the ancient Unitas Fratrum in 1457",
+          "canonical": "Founding of the Unitas Fratrum (Moravian)",
+          "date": "March 1"
+        },
+        {
+          "name": "The Annunciation ('Lady Day')",
+          "canonical": "Annunciation",
+          "date": "March 25"
+        },
+        {
+          "name": "Palm Sunday",
+          "canonical": "Palm Sunday",
+          "date": "movable"
+        },
+        {
+          "name": "Maundy Thursday",
+          "canonical": "Maundy Thursday",
+          "date": "movable"
+        },
+        {
+          "name": "Good Friday",
+          "canonical": "Good Friday",
+          "date": "movable"
+        },
+        {
+          "name": "Great Sabbath",
+          "canonical": "Holy Saturday / Easter Vigil",
+          "date": "movable"
+        },
+        {
+          "name": "Easter",
+          "canonical": "Easter",
+          "date": "movable"
+        },
+        {
+          "name": "Easter Monday",
+          "canonical": "Easter Monday",
+          "date": "movable"
+        },
+        {
+          "name": "Anniversary of the adoption of the Brotherly Agreement in Herrnhut in 1727",
+          "canonical": "Brotherly Agreement anniversary (Moravian)",
+          "date": "May 12"
+        },
+        {
+          "name": "Ascension Day",
+          "canonical": "Ascension",
+          "date": "movable"
+        },
+        {
+          "name": "Pentecost (Whitsunday)",
+          "canonical": "Pentecost",
+          "date": "movable"
+        },
+        {
+          "name": "Trinity Sunday",
+          "canonical": "Trinity Sunday",
+          "date": "movable"
+        },
+        {
+          "name": "Anniversary of the beginning of Herrnhut in 1722",
+          "canonical": "Founding of Herrnhut (Moravian)",
+          "date": "June 17"
+        },
+        {
+          "name": "The Visitation",
+          "canonical": "Visitation of Mary",
+          "date": "July 2"
+        },
+        {
+          "name": "Commemorating the martyrdom of John Hus in 1415",
+          "canonical": "John Hus (Moravian)",
+          "date": "July 6"
+        },
+        {
+          "name": "August 13th Festival",
+          "canonical": "August Thirteenth Festival (Moravian)",
+          "date": "August 13"
+        },
+        {
+          "name": "Children's Festival",
+          "canonical": "Children's Festival (Moravian)",
+          "date": "August 17"
+        },
+        {
+          "name": "Recognition of Christ as Chief Elder of the Moravian Church",
+          "canonical": "Chief Elder recognition, September 16 (Moravian)",
+          "date": "September 16"
+        },
+        {
+          "name": "Michaelmas and All Angels Day",
+          "canonical": "St Michael and All Angels / Archangels",
+          "date": "September 29"
+        },
+        {
+          "name": "Reformation Day",
+          "canonical": "Reformation Day",
+          "date": "October 31"
+        },
+        {
+          "name": "All Saints Day",
+          "canonical": "All Saints",
+          "date": "November 1"
+        },
+        {
+          "name": "November 13th Festival",
+          "canonical": "Chief Elder Festival (Moravian)",
+          "date": "November 13"
+        },
+        {
+          "name": "Christmas Eve",
+          "canonical": "Christmas Eve / Vigil of Christmas",
+          "date": "December 24"
+        },
+        {
+          "name": "Christmas Day",
+          "canonical": "Christmas",
+          "date": "December 25"
+        },
+        {
+          "name": "New Year's Eve",
+          "canonical": "New Year's Eve",
+          "date": "December 31"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,288 @@
+{
+  "slug": "anglican-tec-1979",
+  "denomination": "The Episcopal Church (USA)",
+  "family": "Anglican",
+  "authority": {
+    "document": "The Book of Common Prayer (1979)",
+    "issuer": "The Episcopal Church (General Convention)",
+    "year": 1979,
+    "url": "https://www.bcponline.org/General/calendar.html",
+    "section": "The Calendar of the Church Year, pp. 15-18 (1. Principal Feasts; 2. Sundays; 3. Holy Days; 4. Days of Special Devotion; 5. Days of Optional Observance)"
+  },
+  "binding": "normative",
+  "notes": "Read directly from the bcponline.org text. The BCP's own five numbered classes are: 1 Principal Feasts, 2 Sundays, 3 Holy Days (Other Feasts of Our Lord; Other Major Feasts; Fasts), 4 Days of Special Devotion, 5 Days of Optional Observance. The tiers here re-express those classes by the precedence rules the text states, so they do NOT map one-to-one onto the numbered classes: (a) Holy Name, Presentation and Transfiguration are class-3 Holy Days but 'take precedence of a Sunday', so they form rank 3 above Sundays; (b) the Fasts (Ash Wednesday, Good Friday) are listed in class 3, but 'Feasts appointed on fixed days ... do not take precedence of Ash Wednesday' and none are observed in Holy Week or Easter Week, so they are placed at rank 2 - their position relative to Principal Feasts and Sundays is not stated by the source (they can never coincide) and should not be used for those pairs; (c) all other Feasts of Our Lord and Major Feasts falling on a Sunday are 'normally transferred', so Sundays (rank 4) outrank them (rank 5). No ordering within any class is given: the Principal Feasts are printed Easter Day, All Saints' Day, Ascension Day, Christmas Day, Day of Pentecost, Epiphany, Trinity Sunday, which is not a ranking. The source says 'All feasts of Apostles' and 'All feasts of Evangelists' without naming them; the individual apostle/evangelist days listed here were taken from the same book's month-by-month calendar. Class 4 (Days of Special Devotion: Lenten weekdays and Fridays) is a discipline category, not a precedence rank, and is omitted. A church's feast of dedication or of its patron may be observed on a Sunday outside Advent, Lent and Easter (not encoded). Later General Convention calendar revisions (e.g. Lesser Feasts and Fasts) are not reflected.",
+  "tiers": [
+    {
+      "rank": 1,
+      "tier_name": "Principal Feasts",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Easter Day",
+          "canonical": "Easter",
+          "date": "movable"
+        },
+        {
+          "name": "All Saints' Day",
+          "canonical": "All Saints",
+          "date": "November 1"
+        },
+        {
+          "name": "Ascension Day",
+          "canonical": "Ascension",
+          "date": "movable"
+        },
+        {
+          "name": "Christmas Day",
+          "canonical": "Christmas",
+          "date": "December 25"
+        },
+        {
+          "name": "The Day of Pentecost",
+          "canonical": "Pentecost",
+          "date": "movable"
+        },
+        {
+          "name": "The Epiphany",
+          "canonical": "Epiphany",
+          "date": "January 6"
+        },
+        {
+          "name": "Trinity Sunday",
+          "canonical": "Trinity Sunday",
+          "date": "movable"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "tier_name": "Fasts (listed under Holy Days; fixed feasts never take precedence of them)",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Ash Wednesday",
+          "canonical": "Ash Wednesday",
+          "date": "movable"
+        },
+        {
+          "name": "Good Friday",
+          "canonical": "Good Friday",
+          "date": "movable"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "tier_name": "Feasts of Our Lord that take precedence of a Sunday",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "The Holy Name",
+          "canonical": "Holy Name of Jesus",
+          "date": "January 1"
+        },
+        {
+          "name": "The Presentation",
+          "canonical": "Presentation of the Lord",
+          "date": "February 2"
+        },
+        {
+          "name": "The Transfiguration",
+          "canonical": "Transfiguration",
+          "date": "August 6"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "tier_name": "Sundays",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "All Sundays of the year",
+          "canonical": "Sunday (ordinary)",
+          "date": "movable (weekly)"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "tier_name": "Holy Days: other Feasts of Our Lord and other Major Feasts",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Saint John the Baptist",
+          "canonical": "Nativity of St John the Baptist",
+          "date": "June 24"
+        },
+        {
+          "name": "The Annunciation",
+          "canonical": "Annunciation",
+          "date": "March 25"
+        },
+        {
+          "name": "Holy Cross Day",
+          "canonical": "Exaltation of the Holy Cross",
+          "date": "September 14"
+        },
+        {
+          "name": "The Visitation",
+          "canonical": "Visitation of Mary",
+          "date": "May 31"
+        },
+        {
+          "name": "The Confession of Saint Peter the Apostle",
+          "canonical": "Confession of St Peter",
+          "date": "January 18"
+        },
+        {
+          "name": "The Conversion of Saint Paul the Apostle",
+          "canonical": "Conversion of St Paul",
+          "date": "January 25"
+        },
+        {
+          "name": "Saint Matthias the Apostle",
+          "canonical": "St Matthias",
+          "date": "February 24"
+        },
+        {
+          "name": "Saint Mark the Evangelist",
+          "canonical": "St Mark",
+          "date": "April 25"
+        },
+        {
+          "name": "Saint Philip and Saint James, Apostles",
+          "canonical": "Sts Philip and James",
+          "date": "May 1"
+        },
+        {
+          "name": "Saint Barnabas the Apostle",
+          "canonical": "St Barnabas",
+          "date": "June 11"
+        },
+        {
+          "name": "Saint Peter and Saint Paul, Apostles",
+          "canonical": "Sts Peter and Paul",
+          "date": "June 29"
+        },
+        {
+          "name": "Saint James the Apostle",
+          "canonical": "St James the Greater",
+          "date": "July 25"
+        },
+        {
+          "name": "Saint Bartholomew the Apostle",
+          "canonical": "St Bartholomew",
+          "date": "August 24"
+        },
+        {
+          "name": "Saint Matthew, Apostle and Evangelist",
+          "canonical": "St Matthew",
+          "date": "September 21"
+        },
+        {
+          "name": "Saint Luke the Evangelist",
+          "canonical": "St Luke",
+          "date": "October 18"
+        },
+        {
+          "name": "Saint Simon and Saint Jude, Apostles",
+          "canonical": "Sts Simon and Jude",
+          "date": "October 28"
+        },
+        {
+          "name": "Saint Andrew the Apostle",
+          "canonical": "St Andrew",
+          "date": "November 30"
+        },
+        {
+          "name": "Saint Thomas the Apostle",
+          "canonical": "St Thomas the Apostle",
+          "date": "December 21"
+        },
+        {
+          "name": "Saint John, Apostle and Evangelist",
+          "canonical": "St John the Evangelist",
+          "date": "December 27"
+        },
+        {
+          "name": "Saint Mary the Virgin",
+          "canonical": "Assumption / Dormition of Mary",
+          "date": "August 15"
+        },
+        {
+          "name": "Saint Michael and All Angels",
+          "canonical": "St Michael and All Angels / Archangels",
+          "date": "September 29"
+        },
+        {
+          "name": "Saint Stephen",
+          "canonical": "St Stephen",
+          "date": "December 26"
+        },
+        {
+          "name": "Saint James of Jerusalem",
+          "canonical": "St James of Jerusalem",
+          "date": "October 23"
+        },
+        {
+          "name": "The Holy Innocents",
+          "canonical": "Holy Innocents",
+          "date": "December 28"
+        },
+        {
+          "name": "Independence Day",
+          "canonical": "Independence Day (US)",
+          "date": "July 4"
+        },
+        {
+          "name": "Saint Joseph",
+          "canonical": "St Joseph",
+          "date": "March 19"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "canonical": "Thanksgiving Day (US)",
+          "date": "fourth Thursday in November"
+        },
+        {
+          "name": "Saint Mary Magdalene",
+          "canonical": "St Mary Magdalene",
+          "date": "July 22"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "tier_name": "Days of Optional Observance",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Commemorations listed in the Calendar",
+          "canonical": "Commemorations",
+          "date": "various"
+        },
+        {
+          "name": "Other Commemorations, using the Common of Saints",
+          "canonical": "Commemorations (local)",
+          "date": "various"
+        },
+        {
+          "name": "The Ember Days",
+          "canonical": "Ember Days",
+          "date": "movable"
+        },
+        {
+          "name": "The Rogation Days",
+          "canonical": "Rogation Days",
+          "date": "Monday-Wednesday before Ascension Day"
+        },
+        {
+          "name": "Various Occasions",
+          "canonical": "Various Occasions (votives)",
+          "date": "any"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "jehovahs-witnesses",
+  "denomination": "Jehovah's Witnesses",
+  "family": "Restorationist",
+  "authority": {
+    "document": "Frequently Asked Questions About Jehovah's Witnesses: 'Why Don't Jehovah's Witnesses Celebrate Easter?'",
+    "issuer": "Watch Tower Bible and Tract Society of Pennsylvania (jw.org, official website of Jehovah's Witnesses)",
+    "year": null,
+    "url": "https://www.jw.org/en/jehovahs-witnesses/faq/why-not-celebrate-easter/",
+    "section": "'Why don't Jehovah's Witnesses celebrate Easter?'",
+    "quote": "The Easter holiday celebration is not based on the Bible. Jesus commanded that we commemorate his death, not his resurrection. We observe this Memorial each year on the anniversary of his death according to the Bible's lunar calendar."
+  },
+  "binding": "normative",
+  "notes": "All quotes verified on jw.org (pages are undated, hence year null). Christmas FAQ (https://www.jw.org/en/jehovahs-witnesses/faq/why-not-celebrate-christmas/): \"Jesus commanded that we commemorate his death, not his birth.\" and \"We believe that Christmas is not approved by God because it is rooted in pagan customs and rites.\" Easter FAQ also: \"We believe that the origins of Easter customs, which come from ancient fertility rites, make Easter unacceptable to God.\" Lord's Supper FAQ (https://www.jw.org/en/jehovahs-witnesses/faq/lords-supper/): the Memorial \"was observed once each year by the early Christians, and Jehovah's Witnesses follow that Bible-based pattern\" and \"He introduced the observance after sundown on Nisan 14, 33 C.E. ... We continue to observe the Memorial on this date each year\"; the date is computed by their own method, not the modern Jewish calendar, and can fall on any weekday. Witnesses keep no weekly Sabbath or holy Sunday (meetings are held weekly but no day is treated as holy; this last point is from general knowledge, not from the pages fetched). Other holidays they reject (birthdays, etc.) were not researched.",
+  "tiers": [
+    {
+      "rank": 1,
+      "tier_name": "The one annual observance",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "the Memorial of Jesus' death (the Lord's Evening Meal)",
+          "canonical": "Memorial of Christ's death (Nisan 14)",
+          "date": "Nisan 14, after sundown, yearly"
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    "Christmas",
+    "Easter"
+  ]
+}

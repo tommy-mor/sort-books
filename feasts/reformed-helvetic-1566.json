@@ -1,0 +1,70 @@
+{
+  "slug": "reformed-helvetic-1566",
+  "denomination": "Swiss Reformed and other Reformed churches subscribing the Second Helvetic Confession",
+  "family": "Reformed",
+  "authority": {
+    "document": "Second Helvetic Confession (Confessio Helvetica Posterior)",
+    "issuer": "Heinrich Bullinger; adopted by the Swiss Reformed churches (and later by Reformed churches in Scotland, Hungary, Poland, France)",
+    "year": 1566,
+    "url": "https://www.ccel.org/creeds/helvetic.htm",
+    "section": "Chapter XXIV, Of Holy Days, Fasts and the Choice of Foods: 'The Festivals of Christ and the Saints'",
+    "quote": "Moreover, if in Christian liberty the churches religiously celebrate the memory of the Lord's nativity, circumcision, passion, resurrection, and of his ascension into heaven, and the sending of the Holy Spirit upon his disciples, we approve of it highly. but we do not approve of feasts instituted for men and for saints."
+  },
+  "binding": "normative",
+  "notes": "Quote verified verbatim from the CCEL English text (the lower-case 'but' is in that transcription). Same chapter on the Lord's Day: \"the Lord's Day itself, ever since the apostles' time, was set aside for them and for a holy rest, a practice now rightly preserved by our Churches for the sake of worship and love.\" And: \"we do not believe that one day is any holier than another ... Moreover, we celebrate the Lord's Day and not the Sabbath as a free observance.\" On saints: \"holy days which have been instituted for the saints and which we have abolished, have much that is absurd and useless, and are not to be tolerated.\" CAUTION on the tiering: the confession does not say the Lord's Day outranks the festivals of Christ in holiness (it denies any day is holier). Tier 1 vs tier 2 here reflects only that the Lord's Day is stated as the churches' preserved practice while the six festivals are approved 'if in Christian liberty' churches keep them (permitted, not required). The six festivals are listed in the source's own order, which is the chronological order of Christ's life, not a ranking, hence ordered_within=false. The source names events, not feast-day titles; 'passion' is mapped to Good Friday.",
+  "tiers": [
+    {
+      "rank": 1,
+      "tier_name": "The Lord's Day (preserved practice of the churches)",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "the Lord's Day",
+          "canonical": "Sunday (ordinary)",
+          "date": "every Sunday (first day of the week)"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "tier_name": "Festivals of Christ approved in Christian liberty",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "the memory of the Lord's nativity",
+          "canonical": "Christmas",
+          "date": "December 25"
+        },
+        {
+          "name": "circumcision",
+          "canonical": "Circumcision of Christ",
+          "date": "January 1"
+        },
+        {
+          "name": "passion",
+          "canonical": "Good Friday",
+          "date": "Friday before Easter"
+        },
+        {
+          "name": "resurrection",
+          "canonical": "Easter",
+          "date": "movable"
+        },
+        {
+          "name": "his ascension into heaven",
+          "canonical": "Ascension",
+          "date": "40th day of Easter (Thursday)"
+        },
+        {
+          "name": "the sending of the Holy Spirit upon his disciples",
+          "canonical": "Pentecost",
+          "date": "50th day of Easter"
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    "ALL saints' days",
+    "Sabbath (Saturday)"
+  ]
+}

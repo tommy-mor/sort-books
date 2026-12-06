@@ -1,0 +1,30 @@
+{
+  "slug": "reformed-rca",
+  "denomination": "Reformed Church in America",
+  "family": "Reformed",
+  "authority": {
+    "document": "The Book of Church Order (2025 edition)",
+    "issuer": "General Synod of the Reformed Church in America",
+    "year": 2025,
+    "url": "https://www.rca.org/wp-content/uploads/2025/09/BCO_2025_English_complete.pdf",
+    "section": "Chapter 1, Part I, Article 2, Section 11a",
+    "quote": "The order of worship on the Lord's Day shall be in accordance with the Liturgy of the Reformed Church in America, or with the principles set forth in the Directory for Worship, as the consistory may direct for the edification and profit of the congregation."
+  },
+  "binding": "normative",
+  "notes": "The RCA no longer has an equivalent of Dort art. 67. A full-text search of the 2025 BCO PDF found NO occurrence of 'Christmas', 'Good Friday', 'Ascension', 'festival' or 'holy day'; the only day the BCO regulates is the Lord's Day (binding 'normative' applies to that alone). So there is no official RCA ranking of feasts. The RCA's Directory for Worship (https://www.rca.org/liturgy/directory-for-worship/), which the RCA describes as descriptive rather than prescriptive, commends the lectionary because \"it follows the Christian year with its focus upon Christ\"; it gives no ranked list. No feasts are rejected.",
+  "tiers": [
+    {
+      "rank": 1,
+      "tier_name": "The Lord's Day",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "the Lord's Day",
+          "canonical": "Sunday (ordinary)",
+          "date": "every Sunday (first day of the week)"
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

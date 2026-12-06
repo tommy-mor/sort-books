@@ -1,0 +1,32 @@
+{
+  "slug": "baptist-1689",
+  "denomination": "Particular (Reformed) Baptists",
+  "family": "Baptist",
+  "authority": {
+    "document": "Second London Baptist Confession of Faith (written 1677, adopted 1689)",
+    "issuer": "General Assembly of Particular Baptist churches, London",
+    "year": 1689,
+    "url": "https://www.the1689confession.com/1689/chapter-22",
+    "section": "Chapter 22, Of Religious Worship and the Sabbath Day, paragraph 7",
+    "quote": "he has particularly appointed one day in seven for a sabbath to be kept holy unto him, which from the beginning of the world to the resurrection of Christ was the last day of the week, and from the resurrection of Christ was changed into the first day of the week, which is called the Lord's Day: and is to be continued to the end of the world as the Christian Sabbath, the observation of the last day of the week being abolished."
+  },
+  "binding": "normative",
+  "notes": "Quote verified from the URL (modernised spelling, 'has' for 'hath'; footnote numbers removed). Paragraph 5 adds: \"moreover, solemn humiliation, with fastings, and thanksgivings, upon special occasions, ought to be used in an holy and religious manner.\" The confession names the Lord's Day as the only appointed holy day and explicitly abolishes the seventh-day Sabbath (a clause added to the Westminster wording). It does NOT contain an explicit sentence abolishing Christmas, Easter or other festival days (that sentence is in the Westminster Directory, which Baptists did not adopt); rejection of them was historic Particular Baptist practice by the regulative principle but is an inference, not the text, so they are not listed under 'rejected'. Binding only on churches that subscribe the confession.",
+  "tiers": [
+    {
+      "rank": 1,
+      "tier_name": "The Christian Sabbath",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "the first day of the week, which is called the Lord's Day",
+          "canonical": "Sunday (ordinary)",
+          "date": "every Sunday (first day of the week)"
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    "Sabbath (Saturday)"
+  ]
+}

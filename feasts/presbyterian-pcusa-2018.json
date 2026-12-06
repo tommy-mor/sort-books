@@ -1,0 +1,114 @@
+{
+  "slug": "presbyterian-pcusa-2018",
+  "denomination": "Presbyterian Church (U.S.A.)",
+  "family": "Reformed",
+  "authority": {
+    "document": "Directory for Worship (Book of Order, Part II of the Constitution of the PC(USA); revised text in force from 2017, the basis of the 2018 Book of Common Worship)",
+    "issuer": "General Assembly of the Presbyterian Church (U.S.A.), ratified by the presbyteries",
+    "year": 2017,
+    "url": "https://pma.pcusa.org/ministries/worship/rdfw-chapter-one/",
+    "section": "W-1.0202: Time",
+    "quote": "At the heart of the Christian year is the mystery of Christ's death and resurrection, with the seasons of Lent and Easter encompassing Ash Wednesday, the Great Three Days—Maundy Thursday, Good Friday, and the Easter Vigil—the Resurrection and Ascension of the Lord, and the Day of Pentecost."
+  },
+  "binding": "normative",
+  "notes": "Quote verified from the PC(USA) page reproducing the revised Directory for Worship. Surrounding text: \"The first Christians began to celebrate Jesus' resurrection every Lord's Day ... The Church continues to gather, especially on the first day of the week\"; \"The year begins with a focus on Christ's incarnation, with the seasons of Advent and Christmas encompassing the Nativity and Epiphany of the Lord. After Epiphany we celebrate Jesus' Baptism and Transfiguration. ... After Pentecost we commemorate Trinity Sunday, All Saints Day, and the Reign of Christ.\" Then: \"We mark other occasions in worship ... provided that they never distract from the worship of the triune God.\" The Directory is constitutional, but it describes rather than commands these festivals; no PC(USA) text assigns numeric ranks. THE TIERING IS MY READING of two phrases: the Lord's Day is the primary gathering ('especially on the first day of the week'), and the Lent-Easter cycle is called 'the heart of the Christian year'; everything else named is tier 3. If that reading is too strong, merge tiers 2 and 3. Order within tiers is the source's calendar order, not a ranking. Seasons (Advent, Christmas season, Lent, Easter season) are named in the source but not listed as feasts. I did NOT consult the 2018 Book of Common Worship itself; the PC(USA) 'Christian Year' web page (https://pcusa.org/about-pcusa/agencies-entities/life-witness/ministry-areas/theology-worship/worship/christian-year) lists the same festivals plus Passion/Palm Sunday, grouped as Christmas Cycle / Easter Cycle / Time after Epiphany / Time after Pentecost, with no ranking.",
+  "tiers": [
+    {
+      "rank": 1,
+      "tier_name": "The Lord's Day",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "the Lord's Day",
+          "canonical": "Sunday (ordinary)",
+          "date": "every Sunday (first day of the week)"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "tier_name": "'The heart of the Christian year': Christ's death and resurrection",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Ash Wednesday",
+          "canonical": "Ash Wednesday",
+          "date": "46 days before Easter"
+        },
+        {
+          "name": "Maundy Thursday",
+          "canonical": "Maundy Thursday",
+          "date": "Thursday before Easter"
+        },
+        {
+          "name": "Good Friday",
+          "canonical": "Good Friday",
+          "date": "Friday before Easter"
+        },
+        {
+          "name": "the Easter Vigil",
+          "canonical": "Easter Vigil",
+          "date": "night before Easter"
+        },
+        {
+          "name": "the Resurrection of the Lord",
+          "canonical": "Easter",
+          "date": "movable"
+        },
+        {
+          "name": "the Ascension of the Lord",
+          "canonical": "Ascension",
+          "date": "40th day of Easter (Thursday)"
+        },
+        {
+          "name": "the Day of Pentecost",
+          "canonical": "Pentecost",
+          "date": "50th day of Easter"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "tier_name": "Other festivals of the Christian year named in the Directory",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "the Nativity of the Lord",
+          "canonical": "Christmas",
+          "date": "December 25"
+        },
+        {
+          "name": "Epiphany of the Lord",
+          "canonical": "Epiphany",
+          "date": "January 6"
+        },
+        {
+          "name": "Jesus' Baptism",
+          "canonical": "Baptism of the Lord",
+          "date": "Sunday after Epiphany"
+        },
+        {
+          "name": "Transfiguration",
+          "canonical": "Transfiguration",
+          "date": "last Sunday before Lent"
+        },
+        {
+          "name": "Trinity Sunday",
+          "canonical": "Trinity Sunday",
+          "date": "Sunday after Pentecost"
+        },
+        {
+          "name": "All Saints Day",
+          "canonical": "All Saints' Day",
+          "date": "November 1"
+        },
+        {
+          "name": "the Reign of Christ",
+          "canonical": "Christ the King",
+          "date": "last Sunday before Advent"
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

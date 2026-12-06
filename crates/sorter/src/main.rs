@@ -65,11 +65,20 @@ enum Cmd {
         /// chapter:verse numbered text such as the King James Bible.
         #[arg(long, value_enum, default_value_t = Unit::Sentences)]
         unit: Unit,
+        /// Questions per request; lower it for providers with a smaller cap.
+        #[arg(long, default_value_t = decisions::MAX_QUESTIONS)]
+        max_questions: usize,
         /// Only use the first N sentences (for trying things out).
         #[arg(long)]
         limit: Option<usize>,
         #[arg(long, default_value_t = 1)]
         seed: u64,
+        /// Ask exactly the pairs another run asked, round for round,
+        /// instead of dealing new ones. Runs that share a schedule can be
+        /// compared pair by pair, which is far sharper than comparing
+        /// two rankings built from different pairs.
+        #[arg(long)]
+        pairs_from: Option<PathBuf>,
     },
     /// Print the current ranking of a run.
     Top {
@@ -91,6 +100,9 @@ enum Cmd {
 enum Unit {
     Sentences,
     Verses,
+    /// One item per line of a tab-separated file: label, text shown to
+    /// the model, and optionally a group.
+    Lines,
 }
 
 #[derive(Serialize, Deserialize)]
@@ -188,6 +200,8 @@ async fn run(
     limit: Option<usize>,
     seed: u64,
     unit: Unit,
+    max_questions: usize,
+    pairs_from: Option<PathBuf>,
 ) -> Result<(), String> {
     let name = name.unwrap_or_else(|| book.file_stem().unwrap_or_default().to_string_lossy().into_owned());
     let dir = PathBuf::from("runs").join(&name);
@@ -220,6 +234,18 @@ async fn run(
                     if groups.iter().all(String::is_empty) { Vec::new() } else { groups },
                 )
             }
+            Unit::Lines => {
+                let (mut items, mut labels, mut groups) = (Vec::new(), Vec::new(), Vec::new());
+                for line in raw.lines().filter(|l| !l.trim().is_empty()) {
+                    let mut f = line.split('\t');
+                    let label = f.next().unwrap_or("").trim().to_string();
+                    let text = f.next().map(|t| t.trim().to_string()).unwrap_or_else(|| label.clone());
+                    groups.push(f.next().unwrap_or("").trim().to_string());
+                    items.push(text);
+                    labels.push(label);
+                }
+                (items, labels, groups)
+            }
         };
         if let Some(l) = limit {
             items.truncate(l);
@@ -244,7 +270,7 @@ async fn run(
         return Err("book has fewer than two sentences".into());
     }
 
-    let client = decisions::Client::from_env(&model, &prompt, mirror)?;
+    let client = decisions::Client::from_env(&model, &prompt, mirror, max_questions)?;
     let (mut ranker, first_round) = load_ranker(&dir, n)?;
     ranker.solve(SOLVE_ITERS, SOLVE_TOL);
     let mut log = std::fs::OpenOptions::new()
@@ -272,10 +298,31 @@ async fn run(
     let started = Instant::now();
     let mut prev_order = ranker.order();
 
+    let schedule: Option<Vec<votelog::Vote>> = match &pairs_from {
+        Some(src) => {
+            let bytes = std::fs::read(src.join("votes.bin")).map_err(|e| format!("read {}: {e}", src.display()))?;
+            let votes = votelog::decode_all(&bytes);
+            if votes.iter().any(|v| v.a as usize >= n || v.b as usize >= n) {
+                return Err(format!("{} ranks more items than this run", src.display()));
+            }
+            Some(votes)
+        }
+        None => None,
+    };
+
     for round in first_round..rounds {
         let window = pair::window_for_round(n, round, shrink, min_window);
-        let mut rng = Rng::new(seed.wrapping_mul(1_000_003).wrapping_add(round as u64));
-        let pairs = pair::deal_round(&ranker, window, &excluded, &mut rng);
+        let pairs = match &schedule {
+            Some(votes) => votes
+                .iter()
+                .filter(|v| v.round == round && !excluded[v.a as usize] && !excluded[v.b as usize])
+                .map(|v| (v.a, v.b))
+                .collect(),
+            None => {
+                let mut rng = Rng::new(seed.wrapping_mul(1_000_003).wrapping_add(round as u64));
+                pair::deal_round(&ranker, window, &excluded, &mut rng)
+            }
+        };
         if pairs.is_empty() {
             eprintln!("every pair has been judged; nothing left to deal");
             break;
@@ -463,8 +510,12 @@ fn summarize(meta: &Meta, order: &[u32]) {
         table("group", &|i| meta.groups.get(i).cloned(), true);
     }
     if !meta.labels.is_empty() {
-        // "1 Samuel 3:4" -> "1 Samuel"
-        table("book (best first)", &|i| meta.label(i).rsplit_once(' ').map(|(b, _)| b.to_string()), false);
+        // "1 Samuel 3:4" -> "1 Samuel"; only for chapter:verse labels
+        table(
+            "book (best first)",
+            &|i| meta.label(i).rsplit_once(' ').filter(|(_, v)| v.contains(':')).map(|(b, _)| b.to_string()),
+            false,
+        );
     }
 }
 
@@ -499,8 +550,8 @@ async fn serve(port: u16) -> Result<(), String> {
 #[tokio::main]
 async fn main() -> std::process::ExitCode {
     let result = match Cli::parse().cmd {
-        Cmd::Run { book, name, model, prompt, rounds, concurrency, shrink, min_window, no_mirror, limit, seed, unit } => {
-            run(book, name, model, prompt, rounds, concurrency, shrink, min_window, !no_mirror, limit, seed, unit).await
+        Cmd::Run { book, name, model, prompt, rounds, concurrency, shrink, min_window, no_mirror, limit, seed, unit, max_questions, pairs_from } => {
+            run(book, name, model, prompt, rounds, concurrency, shrink, min_window, !no_mirror, limit, seed, unit, max_questions, pairs_from).await
         }
         Cmd::Top { run, n } => top(&run, n),
         Cmd::Split { book } => std::fs::read_to_string(&book).map_err(|e| e.to_string()).map(|raw| {

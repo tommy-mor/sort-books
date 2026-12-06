@@ -1,0 +1,129 @@
+{
+  "slug": "orthodox-antiochian-classes",
+  "denomination": "Eastern Orthodox Church - Byzantine (Greek/Antiochian) usage as classified in the Antiochian Archdiocese Liturgikon",
+  "family": "Eastern Orthodox",
+  "authority": {
+    "document": "The Liturgikon: The Book of Divine Services for the Priest and Deacon (ed. Bishop Basil Essey); as reproduced in OrthodoxWiki 'Classification of Feasts'",
+    "issuer": "Antiochian Orthodox Christian Archdiocese of North America",
+    "year": null,
+    "url": "https://orthodoxwiki.org/Classification_of_Feasts",
+    "section": "Pascha; First Class; Second Class; Third Class"
+  },
+  "binding": "customary",
+  "notes": "Read via OrthodoxWiki (a stub that cites the Liturgikon and the Diocese of Wichita typikon charts); the Liturgikon itself was not consulted, and its year is not verified. Pascha is 'in a class of its own, ranking above all other commemorations'. The Twelve are split: First Class = feasts of the Lord, whose services suppress all other commemorations even on a Sunday; Second Class = feasts of the Theotokos, which on a Sunday are combined with the Resurrection service. The source counts Presentation of Christ (Feb 2) and Annunciation as Theotokos feasts 'sharing some First Class traits'. Third Class = vigil and polyeleos commemorations of saints; only the four named in the source (those having a leave-taking) are listed. Intermediate (Katholikon, Small Bells), Fourth and Fifth classes exist in the source as empty headings and are omitted. The implication 'Second Class outranks Sunday' is NOT stated; Sunday is therefore not placed in a tier. No official goarch.org ranking could be verified (HTTP 403); the Slavic sign system is in orthodox-typikon-slavic.json.",
+  "tiers": [
+    {
+      "rank": 1,
+      "tier_name": "Pascha (class of its own)",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Pascha (Resurrection of Christ), 'the feast of feasts'",
+          "canonical": "Easter",
+          "date": "movable (Sunday)"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "tier_name": "First Class: Great Feasts of the Lord",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Elevation of the Holy Cross",
+          "canonical": "Exaltation of the Cross",
+          "date": "September 14"
+        },
+        {
+          "name": "Nativity of Christ",
+          "canonical": "Christmas",
+          "date": "December 25"
+        },
+        {
+          "name": "Theophany (Baptism of Christ)",
+          "canonical": "Epiphany",
+          "date": "January 6"
+        },
+        {
+          "name": "Palm Sunday",
+          "canonical": "Palm Sunday",
+          "date": "Sunday before Pascha"
+        },
+        {
+          "name": "Ascension",
+          "canonical": "Ascension",
+          "date": "40 days after Pascha"
+        },
+        {
+          "name": "Pentecost",
+          "canonical": "Pentecost",
+          "date": "50 days after Pascha"
+        },
+        {
+          "name": "Transfiguration",
+          "canonical": "Transfiguration",
+          "date": "August 6"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "tier_name": "Second Class: Great Feasts of the Theotokos",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Nativity of the Theotokos",
+          "canonical": "Nativity of Mary",
+          "date": "September 8"
+        },
+        {
+          "name": "Presentation of the Theotokos",
+          "canonical": "Presentation of Mary",
+          "date": "November 21"
+        },
+        {
+          "name": "Presentation of Christ",
+          "canonical": "Presentation of the Lord",
+          "date": "February 2"
+        },
+        {
+          "name": "Annunciation",
+          "canonical": "Annunciation",
+          "date": "March 25"
+        },
+        {
+          "name": "Dormition of the Theotokos",
+          "canonical": "Assumption / Dormition of Mary",
+          "date": "August 15"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "tier_name": "Third Class: Vigil and Polyeleos commemorations",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "St. Demetrios",
+          "canonical": "St Demetrius of Thessalonica",
+          "date": "October 26"
+        },
+        {
+          "name": "Nativity of the Forerunner",
+          "canonical": "Nativity of John the Baptist",
+          "date": "June 24"
+        },
+        {
+          "name": "Ss. Peter and Paul",
+          "canonical": "Sts Peter and Paul",
+          "date": "June 29"
+        },
+        {
+          "name": "Beheading of the Forerunner",
+          "canonical": "Beheading of John the Baptist",
+          "date": "August 29"
+        }
+      ]
+    }
+  ]
+}

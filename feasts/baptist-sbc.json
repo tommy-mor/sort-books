@@ -1,0 +1,30 @@
+{
+  "slug": "baptist-sbc",
+  "denomination": "Southern Baptist Convention",
+  "family": "Baptist",
+  "authority": {
+    "document": "The Baptist Faith and Message 2000",
+    "issuer": "Southern Baptist Convention",
+    "year": 2000,
+    "url": "https://bfm.sbc.net/bfm2000/",
+    "section": "Article VIII, The Lord's Day",
+    "quote": "The first day of the week is the Lord's Day. It is a Christian institution for regular observance. It commemorates the resurrection of Christ from the dead and should include exercises of worship and spiritual devotion, both public and private."
+  },
+  "binding": "none",
+  "notes": "There is NO official SBC liturgical calendar and no official ranking of feasts. The only day the SBC's confessional statement names is the Lord's Day (quote verified at bfm.sbc.net); the BF&M is a statement of consensus that does not bind autonomous congregations, hence binding 'none'. The one tier below records only that confessional statement. The SBC Executive Committee publishes an annual 'SBC Calendar of Activities' (https://www.sbc.net/resources/calendar/) of monthly ministry emphases and special Sundays; the 2027 edition (checked) lists 'March 28: Easter' and 'December 25: Christmas' as bare dates alongside items like 'Baptism Sunday', 'Sanctity of Life Sunday', the 'Week of Prayer for North American Missions and Annie Armstrong Easter Offering' and the Lottie Moon Christmas Offering. It is a promotional calendar in date order with no ranking, and Baptist Press describes observance of its emphasis Sundays as optional (search snippet; article not opened). Good Friday, Pentecost, Advent and Ascension do not appear in it. In practice (customary, congregation by congregation, not recorded as tiers) Southern Baptists keep Sunday, Easter and Christmas; nothing is officially rejected.",
+  "tiers": [
+    {
+      "rank": 1,
+      "tier_name": "The Lord's Day (confessional statement only)",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "the Lord's Day",
+          "canonical": "Sunday (ordinary)",
+          "date": "every Sunday (first day of the week)"
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

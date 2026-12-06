@@ -1,0 +1,89 @@
+{
+  "slug": "reformed-crc",
+  "denomination": "Christian Reformed Church in North America",
+  "family": "Reformed",
+  "authority": {
+    "document": "Church Order and Its Supplements (2017 edition)",
+    "issuer": "Synod of the Christian Reformed Church in North America",
+    "year": 2017,
+    "url": "https://calvin.edu/library/database/crcnasynod/church_order/2017_church_order.pdf",
+    "section": "Article 51 (a-c)",
+    "quote": "Worship services shall be held in observance of Christmas, Good Friday, Easter, Ascension Day, and Pentecost, and ordinarily on Old and New Year's Day, and annual days of prayer and thanksgiving."
+  },
+  "binding": "normative",
+  "notes": "Quote verified from the 2017 Church Order PDF (text extracted locally). Art. 51-a: \"The congregation shall assemble for worship, ordinarily twice on the Lord's Day, to hear God's Word, to receive the sacraments, to engage in praise and prayer, and to present gifts of gratitude.\" Art. 51-c: \"Special worship services may be proclaimed in times of great stress or blessing for church, nation, or world.\" I verified the 2017 edition only; later editions were not checked and the article may have been revised since. Tiering follows the article's own modal words: Lord's Day (clause a), then days on which services 'shall be held', then days kept 'ordinarily'. The order within each tier is calendar order, not a ranking. This article is the modern descendant of Dort art. 67 (Circumcision dropped, Good Friday added, per the 1914 CRC revision as reported by secondary sources). The CRC also circulates an annual 'Special Days to be Observed' sheet (e.g. https://www.crcna.org/sites/default/files/2020_special_days_to_be_observed.pdf) that adds Ash Wednesday, Palm Sunday, Reformation Sunday and denominational emphasis days in calendar order with no ranking.",
+  "tiers": [
+    {
+      "rank": 1,
+      "tier_name": "The Lord's Day",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "the Lord's Day",
+          "canonical": "Sunday (ordinary)",
+          "date": "every Sunday (first day of the week)"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "tier_name": "Days on which worship services shall be held",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Christmas",
+          "canonical": "Christmas",
+          "date": "December 25"
+        },
+        {
+          "name": "Good Friday",
+          "canonical": "Good Friday",
+          "date": "Friday before Easter"
+        },
+        {
+          "name": "Easter",
+          "canonical": "Easter",
+          "date": "movable"
+        },
+        {
+          "name": "Ascension Day",
+          "canonical": "Ascension",
+          "date": "40th day of Easter (Thursday)"
+        },
+        {
+          "name": "Pentecost",
+          "canonical": "Pentecost",
+          "date": "50th day of Easter"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "tier_name": "Days on which services are ordinarily held",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Old Year's Day",
+          "canonical": "New Year's Eve",
+          "date": "December 31"
+        },
+        {
+          "name": "New Year's Day",
+          "canonical": "New Year's Day",
+          "date": "January 1"
+        },
+        {
+          "name": "annual day of prayer",
+          "canonical": "Annual Day of Prayer",
+          "date": "set annually (second Wednesday of March in CRC practice)"
+        },
+        {
+          "name": "annual day of thanksgiving",
+          "canonical": "Thanksgiving Day",
+          "date": "national Thanksgiving Day (US November / Canada October)"
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

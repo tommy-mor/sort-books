@@ -1,0 +1,720 @@
+{
+  "slug": "catholic-1960",
+  "denomination": "Roman Catholic (Roman Rite, 1960 rubrics / 1962 Missal, 'extraordinary form')",
+  "family": "Catholic",
+  "authority": {
+    "document": "Code of Rubrics (Codex Rubricarum; Rubricae generales), promulgated by the motu proprio Rubricarum instructum; 'Table of Liturgical Days arranged in the order of precedence', with the appended Tables of Liturgical Days listing the feasts of the 1st and 2nd class",
+    "issuer": "Pope John XXIII / Sacred Congregation of Rites",
+    "year": 1960,
+    "url": "https://github.com/DivinumOfficium/divinum-officium/blob/master/web/www/horas/Help/Rubrics/General%20Rubrics.html",
+    "section": "no. 91 (table of precedence, 28 numbered items); Tables of Liturgical Days (named I and II class feasts)"
+  },
+  "binding": "normative",
+  "notes": "Normative for celebrations according to the 1962 liturgical books; superseded for the ordinary form by the 1969 Norms. 'rank' = the item number (1-28) in the no. 91 table; the extra field 'class' gives the I/II/III/IV class to which the item belongs (items 1-13 I class, 14-21 II class, 22-26 III class, 27-28 IV class). Text is from an unofficial English translation of the Code of Rubrics hosted by the Divinum Officium project (General Rubrics.html and 'Tables 1960.txt' in the same folder); the Latin original (AAS 52, 1960) was not consulted, and vatican.va was not found to host the rubrical text itself. Named feasts in items 11, 14, 16, 21 and 26 are not named in the no. 91 table itself; they come from the Code's appended 'Tables of Liturgical Days' (as given in Tables 1960.txt), in that table's order, and are equal in rank within the item (items 13, 14, 20, 24 say 'first the movable, then the fixed', which governs transfer order, not listed here as a ranking). Dates were taken from Wikipedia's 'General Roman Calendar of 1960'. Uncertain: the appended table lists all 2nd class feasts in one list without marking which are 'of the Lord'. I put Holy Name, Holy Family, Baptism of the Lord, Transfiguration, Exaltation of the Cross and Dedication of the Archbasilica of the Most Holy Saviour in item 14, and everything else, including the Purification (2 February, which sits between the two groups in the source list and is often treated as a feast of the Lord under these rubrics), in item 16; the assignment of the Purification and of the Lateran dedication was not verified from the text. Item 2: the source says only 'the sacred triduum'; expanded to its three days for merging. Item 8 (All Souls) yields to a Sunday. Lettered/numbered sub-items in items 12 and 19 are in source order. Individual III class feasts are not listed. No. 16 of the Code adds that a 2nd class Sunday is preferred to 2nd class feasts, but a 1st or 2nd class feast of the Lord replaces a 2nd class Sunday.",
+  "tiers": [
+    {
+      "rank": 1,
+      "tier_name": "1. Christmas day, Easter Sunday and Pentecost Sunday (1st class with octave)",
+      "ordered_within": false,
+      "class": "I",
+      "feasts": [
+        {
+          "name": "Christmas day",
+          "canonical": "Christmas",
+          "date": "25 December"
+        },
+        {
+          "name": "Easter Sunday",
+          "canonical": "Easter",
+          "date": "Easter Sunday (movable)"
+        },
+        {
+          "name": "Pentecost Sunday",
+          "canonical": "Pentecost",
+          "date": "50th day of Easter (Sunday)"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "tier_name": "2. The sacred triduum",
+      "ordered_within": false,
+      "class": "I",
+      "feasts": [
+        {
+          "name": "The sacred triduum (Holy Thursday)",
+          "canonical": "Holy Thursday",
+          "date": "Thursday before Easter"
+        },
+        {
+          "name": "The sacred triduum (Good Friday)",
+          "canonical": "Good Friday",
+          "date": "Friday before Easter"
+        },
+        {
+          "name": "The sacred triduum (Holy Saturday)",
+          "canonical": "Holy Saturday / Easter Vigil",
+          "date": "Saturday before Easter"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "tier_name": "3. The feasts of the Epiphany and the Ascension of our Lord, of the Most Holy Trinity, of Corpus Christi, of the Heart of Jesus and of Christ the King",
+      "ordered_within": false,
+      "class": "I",
+      "feasts": [
+        {
+          "name": "Epiphany of our Lord",
+          "canonical": "Epiphany",
+          "date": "6 January"
+        },
+        {
+          "name": "Ascension of our Lord",
+          "canonical": "Ascension",
+          "date": "Thursday, 40th day of Easter"
+        },
+        {
+          "name": "Most Holy Trinity",
+          "canonical": "Trinity Sunday",
+          "date": "First Sunday after Pentecost"
+        },
+        {
+          "name": "Corpus Christi",
+          "canonical": "Corpus Christi",
+          "date": "Thursday after Trinity Sunday"
+        },
+        {
+          "name": "Heart of Jesus",
+          "canonical": "Sacred Heart of Jesus",
+          "date": "Friday after the Second Sunday after Pentecost"
+        },
+        {
+          "name": "Christ the King",
+          "canonical": "Christ the King",
+          "date": "Last Sunday of October"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "tier_name": "4. The feasts of the Immaculate Conception and of the Assumption of the Blessed Virgin Mary",
+      "ordered_within": false,
+      "class": "I",
+      "feasts": [
+        {
+          "name": "Immaculate Conception of the Blessed Virgin Mary",
+          "canonical": "Immaculate Conception",
+          "date": "8 December"
+        },
+        {
+          "name": "Assumption of the Blessed Virgin Mary",
+          "canonical": "Assumption / Dormition of Mary",
+          "date": "15 August"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "tier_name": "5. The vigil and the octave day of Christmas",
+      "ordered_within": false,
+      "class": "I",
+      "feasts": [
+        {
+          "name": "The vigil of Christmas",
+          "canonical": "Christmas Eve / Vigil of Christmas",
+          "date": "24 December"
+        },
+        {
+          "name": "The octave day of Christmas",
+          "canonical": "Octave Day of Christmas (1 January)",
+          "date": "1 January"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "tier_name": "6. The Sundays of Advent, Lent and Passiontide, and Low Sunday",
+      "ordered_within": false,
+      "class": "I",
+      "feasts": [
+        {
+          "name": "Sundays of Advent",
+          "canonical": "Sunday of Advent",
+          "date": "four Sundays before Christmas"
+        },
+        {
+          "name": "Sundays of Lent",
+          "canonical": "Sunday of Lent",
+          "date": "1st-4th Sundays of Lent"
+        },
+        {
+          "name": "Sundays of Passiontide",
+          "canonical": "Sunday of Lent",
+          "date": "Passion Sunday and Palm Sunday (1st and 2nd Sundays of the Passion)"
+        },
+        {
+          "name": "Low Sunday",
+          "canonical": "Sunday of Easter season",
+          "date": "Sunday after Easter"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "tier_name": "7. Ferias of the 1st class not mentioned above, namely Ash Wednesday and Monday, Tuesday and Wednesday of Holy Week",
+      "ordered_within": false,
+      "class": "I",
+      "feasts": [
+        {
+          "name": "Ash Wednesday",
+          "canonical": "Ash Wednesday",
+          "date": "Wednesday beginning Lent"
+        },
+        {
+          "name": "Monday, Tuesday and Wednesday of Holy Week",
+          "canonical": "Weekday of Holy Week",
+          "date": "Monday-Wednesday of Holy Week"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "tier_name": "8. The commemoration of All the Faithful Departed (which, however, yields to a Sunday occurring on its date)",
+      "ordered_within": false,
+      "class": "I",
+      "feasts": [
+        {
+          "name": "Commemoration of All the Faithful Departed",
+          "canonical": "All Souls",
+          "date": "2 November (3 November if 2 November is a Sunday)"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "tier_name": "9. The vigil of Pentecost",
+      "ordered_within": false,
+      "class": "I",
+      "feasts": [
+        {
+          "name": "The vigil of Pentecost",
+          "canonical": "Vigil of Pentecost",
+          "date": "Saturday before Pentecost"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "tier_name": "10. The days within the octaves of Easter and Pentecost",
+      "ordered_within": false,
+      "class": "I",
+      "feasts": [
+        {
+          "name": "Days within the octave of Easter",
+          "canonical": "Day within the Octave of Easter",
+          "date": "Monday-Saturday after Easter"
+        },
+        {
+          "name": "Days within the octave of Pentecost",
+          "canonical": "Day within the Octave of Pentecost",
+          "date": "Monday-Saturday after Pentecost"
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "tier_name": "11. First class feasts of the universal Church not mentioned above",
+      "ordered_within": false,
+      "class": "I",
+      "feasts": [
+        {
+          "name": "Feast of the Most Precious Blood of Our Lord Jesus Christ",
+          "canonical": "Most Precious Blood",
+          "date": "1 July"
+        },
+        {
+          "name": "Annunciation of the Blessed Virgin Mary",
+          "canonical": "Annunciation",
+          "date": "25 March"
+        },
+        {
+          "name": "Feast of St. Joseph, Spouse of the Blessed Virgin Mary, Confessor, Patron of the Universal Church",
+          "canonical": "St Joseph",
+          "date": "19 March"
+        },
+        {
+          "name": "Feast of St. Joseph the Workman, Spouse of the Blessed Virgin Mary, Confessor",
+          "canonical": "St Joseph the Worker",
+          "date": "1 May"
+        },
+        {
+          "name": "Dedication of St. Michael the Archangel",
+          "canonical": "St Michael and All Angels / Archangels",
+          "date": "29 September"
+        },
+        {
+          "name": "Birthday of St. John the Baptist",
+          "canonical": "Nativity of St John the Baptist",
+          "date": "24 June"
+        },
+        {
+          "name": "Feast of SS. Peter and Paul, Apostles",
+          "canonical": "Sts Peter and Paul",
+          "date": "29 June"
+        },
+        {
+          "name": "Feast of All Saints",
+          "canonical": "All Saints",
+          "date": "1 November"
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "tier_name": "12. Proper 1st class feasts",
+      "ordered_within": true,
+      "class": "I",
+      "feasts": [
+        {
+          "name": "1) the feast of a duly constituted principal patron: a) of a nation b) of a region or province, whether ecclesiastical or civil; c) of a diocese",
+          "canonical": "Proper I class: principal patron of a nation, region/province or diocese",
+          "date": "varies"
+        },
+        {
+          "name": "2) the anniversary of the dedication of the cathedral church",
+          "canonical": "Proper I class: anniversary of dedication of the cathedral",
+          "date": "varies"
+        },
+        {
+          "name": "3) the feast of a duly constituted principal patron of a place or town or city",
+          "canonical": "Proper I class: principal patron of a place, town or city",
+          "date": "varies"
+        },
+        {
+          "name": "4) the feast and the anniversary of the dedication of the local church, or public or semi-public oratory which takes the place of a church",
+          "canonical": "Proper I class: dedication / anniversary of dedication of the local church",
+          "date": "varies"
+        },
+        {
+          "name": "5) the titular feast of the local church",
+          "canonical": "Proper I class: title of the local church",
+          "date": "varies"
+        },
+        {
+          "name": "6) the titular feast of an order or congregation",
+          "canonical": "Proper I class: title of an order or congregation",
+          "date": "varies"
+        },
+        {
+          "name": "7) the feast of a canonized founder of an order or congregation",
+          "canonical": "Proper I class: canonized founder of an order or congregation",
+          "date": "varies"
+        },
+        {
+          "name": "8) the feast of a duly constituted principal patron of an order or congregation, and of a religious province",
+          "canonical": "Proper I class: principal patron of an order, congregation or religious province",
+          "date": "varies"
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "tier_name": "13. Indult feasts of the 1st class, first the movable, then the fixed",
+      "ordered_within": false,
+      "class": "I",
+      "feasts": [
+        {
+          "name": "Indult feasts of the 1st class",
+          "canonical": "Indult feasts of the I class",
+          "date": "varies"
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "tier_name": "14. Second class feasts of our Lord, first the movable, then the fixed",
+      "ordered_within": false,
+      "class": "II",
+      "feasts": [
+        {
+          "name": "Feast of the Most Holy Name of Jesus",
+          "canonical": "Holy Name of Jesus",
+          "date": "Sunday between 1 and 6 January, otherwise 2 January"
+        },
+        {
+          "name": "Feast of the Holy Family, Jesus, Mary and Joseph",
+          "canonical": "Holy Family",
+          "date": "First Sunday after Epiphany"
+        },
+        {
+          "name": "Commemoration of the Baptism of Our Lord Jesus Christ",
+          "canonical": "Baptism of the Lord",
+          "date": "13 January"
+        },
+        {
+          "name": "Transfiguration of Our Lord Jesus Christ",
+          "canonical": "Transfiguration",
+          "date": "6 August"
+        },
+        {
+          "name": "Feast of the Exaltation of the Holy Cross",
+          "canonical": "Exaltation of the Holy Cross",
+          "date": "14 September"
+        },
+        {
+          "name": "Dedication of the Archbasilica of the Most Holy Saviour",
+          "canonical": "Dedication of the Lateran Basilica",
+          "date": "9 November"
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "tier_name": "15. Sundays of the 2nd class",
+      "ordered_within": false,
+      "class": "II",
+      "feasts": [
+        {
+          "name": "Sundays of the 2nd class (all Sundays not of the 1st class)",
+          "canonical": "Sunday (ordinary)",
+          "date": "Sundays after Epiphany, Septuagesima-Quinquagesima, 2nd-5th after Easter, after Pentecost, etc."
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "tier_name": "16. Second class feasts of the universal Church, which are not of the Lord",
+      "ordered_within": false,
+      "class": "II",
+      "feasts": [
+        {
+          "name": "Purification of the Blessed Virgin Mary",
+          "canonical": "Presentation of the Lord / Candlemas",
+          "date": "2 February"
+        },
+        {
+          "name": "Feast of the Blessed Virgin Mary, Queen",
+          "canonical": "Queenship of Mary",
+          "date": "31 May"
+        },
+        {
+          "name": "Visitation of the Blessed Virgin Mary",
+          "canonical": "Visitation of Mary",
+          "date": "2 July"
+        },
+        {
+          "name": "Feast of the Immaculate Heart of the Blessed Virgin Mary",
+          "canonical": "Immaculate Heart of Mary",
+          "date": "22 August"
+        },
+        {
+          "name": "Birthday of the Blessed Virgin Mary",
+          "canonical": "Nativity of Mary",
+          "date": "8 September"
+        },
+        {
+          "name": "Feast of the Seven Sorrows of the Blessed Virgin Mary in September",
+          "canonical": "Our Lady of Sorrows",
+          "date": "15 September"
+        },
+        {
+          "name": "Feast of the Blessed Virgin Mary of the Rosary",
+          "canonical": "Our Lady of the Rosary",
+          "date": "7 October"
+        },
+        {
+          "name": "Feast of the Motherhood of the Blessed Virgin Mary",
+          "canonical": "Mary, Mother of God",
+          "date": "11 October"
+        },
+        {
+          "name": "Feast of St. Andrew, Apostle",
+          "canonical": "St Andrew",
+          "date": "30 November"
+        },
+        {
+          "name": "Feast of St. Thomas, Apostle",
+          "canonical": "St Thomas the Apostle",
+          "date": "21 December"
+        },
+        {
+          "name": "Feast of St. John, Apostle and Evangelist",
+          "canonical": "St John the Evangelist",
+          "date": "27 December"
+        },
+        {
+          "name": "Feast of St. Matthias, Apostle",
+          "canonical": "St Matthias",
+          "date": "24 February (25 in leap years)"
+        },
+        {
+          "name": "Feast of St. Mark, Evangelist",
+          "canonical": "St Mark",
+          "date": "25 April"
+        },
+        {
+          "name": "Feast of SS. Philip and James, Apostles",
+          "canonical": "Sts Philip and James",
+          "date": "11 May"
+        },
+        {
+          "name": "Feast of St. James, Apostle",
+          "canonical": "St James the Greater",
+          "date": "25 July"
+        },
+        {
+          "name": "Feast of St. Bartholomew, Apostle",
+          "canonical": "St Bartholomew",
+          "date": "24 August"
+        },
+        {
+          "name": "Feast of St. Matthew, Apostle and Evangelist",
+          "canonical": "St Matthew",
+          "date": "21 September"
+        },
+        {
+          "name": "Feast of St. Luke, Evangelist",
+          "canonical": "St Luke",
+          "date": "18 October"
+        },
+        {
+          "name": "Feast of SS. Simon and Jude, Apostles",
+          "canonical": "Sts Simon and Jude",
+          "date": "28 October"
+        },
+        {
+          "name": "Feast of St. Stephen, Protomartyr",
+          "canonical": "St Stephen",
+          "date": "26 December"
+        },
+        {
+          "name": "Feast of the Holy Innocents, Martyrs",
+          "canonical": "Holy Innocents",
+          "date": "28 December"
+        },
+        {
+          "name": "Feast of the Chair of St. Peter, Apostle",
+          "canonical": "Chair of St Peter",
+          "date": "22 February"
+        },
+        {
+          "name": "Feast of St. Anne, Mother of the Blessed Virgin Mary",
+          "canonical": "St Anne",
+          "date": "26 July"
+        },
+        {
+          "name": "Feast of St. Lawrence, Martyr",
+          "canonical": "St Lawrence",
+          "date": "10 August"
+        },
+        {
+          "name": "Feast of St. Joachim, Father of the Blessed Virgin Mary",
+          "canonical": "St Joachim",
+          "date": "16 August"
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "tier_name": "17. The days within the octave of Christmas",
+      "ordered_within": false,
+      "class": "II",
+      "feasts": [
+        {
+          "name": "Days within the octave of Christmas",
+          "canonical": "Day within the Octave of Christmas",
+          "date": "26-31 December"
+        }
+      ]
+    },
+    {
+      "rank": 18,
+      "tier_name": "18. Ferias of the 2nd class, namely those of Advent from December 17 to 23 inclusive and the ember days of Advent, Lent and September",
+      "ordered_within": false,
+      "class": "II",
+      "feasts": [
+        {
+          "name": "Ferias of Advent from December 17 to 23 inclusive",
+          "canonical": "Weekday of late Advent (17-24 December)",
+          "date": "17-23 December"
+        },
+        {
+          "name": "Ember days of Advent, Lent and September",
+          "canonical": "Ember Days",
+          "date": "Ember Wednesdays, Fridays and Saturdays of Advent, Lent and September"
+        }
+      ]
+    },
+    {
+      "rank": 19,
+      "tier_name": "19. Proper feasts of the 2nd class",
+      "ordered_within": true,
+      "class": "II",
+      "feasts": [
+        {
+          "name": "1) the feast of a duly constituted secondary patron: a) of a nation; b) of a region or province, whether ecclesiastical or civil; c) of a diocese; d) of a place or town or city",
+          "canonical": "Proper II class: secondary patron of a nation, region, diocese or place",
+          "date": "varies"
+        },
+        {
+          "name": "2) feasts of saints or blessed as specified in no. 43d",
+          "canonical": "Proper II class: saints or blessed per no. 43d",
+          "date": "varies"
+        },
+        {
+          "name": "3) feasts of saints proper to any church (no. 45c)",
+          "canonical": "Proper II class: saints proper to a church",
+          "date": "varies"
+        },
+        {
+          "name": "4) the feast of a beatified founder of an order or congregation (no. 46b)",
+          "canonical": "Proper II class: beatified founder of an order or congregation",
+          "date": "varies"
+        },
+        {
+          "name": "5) the feast of a duly constituted secondary patron of an order or congregation, and of a religious province (no. 46d)",
+          "canonical": "Proper II class: secondary patron of an order, congregation or religious province",
+          "date": "varies"
+        },
+        {
+          "name": "6) feasts of saints or blessed as specified in no. 46e",
+          "canonical": "Proper II class: saints or blessed per no. 46e",
+          "date": "varies"
+        }
+      ]
+    },
+    {
+      "rank": 20,
+      "tier_name": "20. Indult feasts of the 2nd class, first the movable, then the fixed",
+      "ordered_within": false,
+      "class": "II",
+      "feasts": [
+        {
+          "name": "Indult feasts of the 2nd class",
+          "canonical": "Indult feasts of the II class",
+          "date": "varies"
+        }
+      ]
+    },
+    {
+      "rank": 21,
+      "tier_name": "21. Vigils of the second class",
+      "ordered_within": false,
+      "class": "II",
+      "feasts": [
+        {
+          "name": "Vigil of the Ascension of Our Lord",
+          "canonical": "Vigil of the Ascension",
+          "date": "Wednesday before Ascension"
+        },
+        {
+          "name": "Vigil of the Assumption of the Blessed Virgin Mary",
+          "canonical": "Vigil of the Assumption",
+          "date": "14 August"
+        },
+        {
+          "name": "Vigil of the Birthday of St. John the Baptist",
+          "canonical": "Vigil of the Nativity of St John the Baptist",
+          "date": "23 June"
+        },
+        {
+          "name": "Vigil of SS. Peter and Paul, Apostles",
+          "canonical": "Vigil of Sts Peter and Paul",
+          "date": "28 June"
+        }
+      ]
+    },
+    {
+      "rank": 22,
+      "tier_name": "22. The ferias of Lent and Passiontide, from Thursday after Ash Wednesday to Saturday before the 2nd Sunday of the Passion inclusive, except on ember days",
+      "ordered_within": false,
+      "class": "III",
+      "feasts": [
+        {
+          "name": "Ferias of Lent and Passiontide",
+          "canonical": "Weekday of Lent",
+          "date": "Thursday after Ash Wednesday to Saturday before Palm Sunday, except ember days"
+        }
+      ]
+    },
+    {
+      "rank": 23,
+      "tier_name": "23. Feasts of the 3rd class inscribed in particular calendars (first the proper feasts, then indult feasts)",
+      "ordered_within": false,
+      "class": "III",
+      "feasts": [
+        {
+          "name": "Feasts of the 3rd class inscribed in particular calendars",
+          "canonical": "III class feasts (particular calendars)",
+          "date": "varies"
+        }
+      ]
+    },
+    {
+      "rank": 24,
+      "tier_name": "24. Feasts of the 3rd class inscribed in the calendar of the universal Church, first the movable, then the fixed",
+      "ordered_within": false,
+      "class": "III",
+      "feasts": [
+        {
+          "name": "Feasts of the 3rd class inscribed in the calendar of the universal Church",
+          "canonical": "III class feasts (universal calendar)",
+          "date": "various"
+        }
+      ]
+    },
+    {
+      "rank": 25,
+      "tier_name": "25. The ferias of Advent to December 16 inclusive, except the ember days",
+      "ordered_within": false,
+      "class": "III",
+      "feasts": [
+        {
+          "name": "Ferias of Advent to December 16 inclusive",
+          "canonical": "Weekday of early Advent (to 16 December)",
+          "date": "to 16 December"
+        }
+      ]
+    },
+    {
+      "rank": 26,
+      "tier_name": "26. Vigils of the 3rd class",
+      "ordered_within": false,
+      "class": "III",
+      "feasts": [
+        {
+          "name": "Vigil of St. Lawrence, Martyr",
+          "canonical": "Vigil of St Lawrence",
+          "date": "9 August"
+        }
+      ]
+    },
+    {
+      "rank": 27,
+      "tier_name": "27. Saturday office of the Blessed Virgin Mary",
+      "ordered_within": false,
+      "class": "IV",
+      "feasts": [
+        {
+          "name": "Saturday office of the Blessed Virgin Mary",
+          "canonical": "Saturday of the Blessed Virgin Mary",
+          "date": "Saturdays that are ferias of the 4th class"
+        }
+      ]
+    },
+    {
+      "rank": 28,
+      "tier_name": "28. Ferias of the 4th class",
+      "ordered_within": false,
+      "class": "IV",
+      "feasts": [
+        {
+          "name": "Ferias of the 4th class (all other ferias)",
+          "canonical": "Weekday (ordinary)",
+          "date": "all other ferias"
+        }
+      ]
+    }
+  ]
+}

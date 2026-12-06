@@ -1,0 +1,84 @@
+{
+  "slug": "reformed-dort-1619",
+  "denomination": "Dutch Reformed Church (Church Order of Dort)",
+  "family": "Reformed",
+  "authority": {
+    "document": "Church Order of Dort (Kerkorde van Dordrecht)",
+    "issuer": "National Synod of Dordrecht",
+    "year": 1619,
+    "url": "https://www.semperreformanda.com/creeds/church-order-of-dordt/",
+    "section": "Article 67",
+    "quote": "The congregations shall observe, in addition to Sunday, also Christmas, Easter and Pentecost, with the following days. Since in most cities and Provinces of the Netherlands, besides these the days of the Circumcision and Ascension of Christ are also observed, all ministers, wherever this is still the custom, shall put forth effort with the authorities that they may conform with the others."
+  },
+  "binding": "normative",
+  "notes": "Quote verified verbatim from the English translation hosted at the URL (attributed there to Richard R. DeRidder's translation; an inline page marker 'p. 555' was removed from the quote). I did not check the Dutch/Latin original of 1619. From memory (UNVERIFIED) the Dutch reads that ministers are to labour with the authorities where Circumcision and Ascension are NOT yet in use, so that those places conform to the majority that keep them; the English 'wherever this is still the custom' is ambiguous on that point. 'With the following days' means the day after each of the three feasts (second Christmas day, Easter Monday, Pentecost Monday). Tiering rationale: tier 2 feasts are commanded outright; tier 3 are stated as the custom of most places toward which the rest should conform. 'In addition to Sunday' is the only basis for putting Sunday in a tier above; the article does not otherwise rank Sunday against the feasts. Order inside tier 2 is calendar order, not a ranking. The Protestant Reformed Churches still use a later (1914 CRC-derived) redaction of art. 67 adding Good Friday, Ascension Day, Day of Prayer, National Thanksgiving Day, Old and New Year's Day (seen only in a search snippet of prca.org, not verified from the page). Good Friday is absent from the 1619 article.",
+  "tiers": [
+    {
+      "rank": 1,
+      "tier_name": "Sunday",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Sunday",
+          "canonical": "Sunday (ordinary)",
+          "date": "every Sunday (first day of the week)"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "tier_name": "Feasts all congregations shall observe",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Christmas",
+          "canonical": "Christmas",
+          "date": "December 25"
+        },
+        {
+          "name": "Easter",
+          "canonical": "Easter",
+          "date": "movable"
+        },
+        {
+          "name": "Pentecost",
+          "canonical": "Pentecost",
+          "date": "50th day of Easter"
+        },
+        {
+          "name": "the following day [after Christmas]",
+          "canonical": "Second day of Christmas (St Stephen's Day)",
+          "date": "December 26"
+        },
+        {
+          "name": "the following day [after Easter]",
+          "canonical": "Easter Monday",
+          "date": "Monday after Easter"
+        },
+        {
+          "name": "the following day [after Pentecost]",
+          "canonical": "Pentecost Monday",
+          "date": "Monday after Pentecost"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "tier_name": "Days observed in most cities and provinces (others to conform)",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "the Circumcision of Christ",
+          "canonical": "Circumcision of Christ",
+          "date": "January 1"
+        },
+        {
+          "name": "the Ascension of Christ",
+          "canonical": "Ascension",
+          "date": "40th day of Easter (Thursday)"
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

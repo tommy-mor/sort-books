@@ -1,0 +1,105 @@
+{
+  "slug": "syriac",
+  "denomination": "Syriac Orthodox Church of Antioch",
+  "family": "Oriental Orthodox",
+  "authority": {
+    "document": "The Spiritual Treasure on Canonical Prayer (Patriarch Ignatius Aphrem I Barsoum, trans. Joseph Tarzi), as excerpted in 'Feasts Celebrated in the Syriac Orthodox Church'",
+    "issuer": "Archdiocese of the Syrian Orthodox Church in the Western US; web text by Syriac Orthodox Resources",
+    "year": 1999,
+    "url": "http://syriacorthodoxresources.org/Feast/index.html",
+    "section": "opening paragraph (two classes of feasts)"
+  },
+  "binding": "customary",
+  "notes": "The only official ranking found is a two-class division: 'moronoyotho, or feasts pertaining to the Lord (e.g., Christmas, Easter), and dukhronos, or commemorating the Virgin Mary and the Saints'. No numbered list (e.g. 'seven feasts of the Lord') was found in an official Syriac Orthodox source. The source page names only Christmas and Easter as moronoyo examples; the other tier-1 entries are those named as moronoyo ('feasts of the Lord', given pre-eminence, including Sundays) on the archdiocesan calendar page https://soc-wus.org/ourchurch/syriac%20calendar.htm, read only through an automated summary - treat them as less firmly verified. Palm Sunday, Pentecost and Exaltation of the Cross are probably moronoyo too but were not explicitly classed in what was read, so they are omitted; the Annunciation's class was also not stated (soc-wus notes the Eucharist is offered for it even on Good Friday). Tier 2 entries are examples of Marian and saints' days from the source's fixed calendar (which gives the Birth of Mary as September 7; soc-wus gives September 8). The syriacorthodoxresources.org HTTPS certificate was expired; page read over plain HTTP.",
+  "tiers": [
+    {
+      "rank": 1,
+      "tier_name": "Moronoyotho (feasts pertaining to the Lord)",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Christmas (Nativity of the Lord)",
+          "canonical": "Christmas",
+          "date": "December 25"
+        },
+        {
+          "name": "Circumcision of the Lord",
+          "canonical": "Circumcision of the Lord",
+          "date": "January 1"
+        },
+        {
+          "name": "Baptism of Christ (Epiphany)",
+          "canonical": "Epiphany",
+          "date": "January 6"
+        },
+        {
+          "name": "Presentation of the Lord in the Temple",
+          "canonical": "Presentation of the Lord",
+          "date": "February 2"
+        },
+        {
+          "name": "Transfiguration of Christ",
+          "canonical": "Transfiguration",
+          "date": "August 6"
+        },
+        {
+          "name": "Good Friday (Crucifixion)",
+          "canonical": "Good Friday",
+          "date": "Friday of Passion Week"
+        },
+        {
+          "name": "Easter Sunday (Resurrection, qyomto)",
+          "canonical": "Easter",
+          "date": "movable (Julian computation)"
+        },
+        {
+          "name": "Ascension",
+          "canonical": "Ascension",
+          "date": "Thursday, 40th day after Easter"
+        },
+        {
+          "name": "Sundays",
+          "canonical": "Sunday (ordinary)",
+          "date": "weekly"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "tier_name": "Dukhrone (commemorations of the Virgin Mary and the Saints)",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Assumption of the Mother of God",
+          "canonical": "Assumption / Dormition of Mary",
+          "date": "August 15"
+        },
+        {
+          "name": "Birth of Holy Virgin Mary",
+          "canonical": "Nativity of Mary",
+          "date": "September 7 (source) / September 8"
+        },
+        {
+          "name": "Sts. Peter and Paul",
+          "canonical": "Sts Peter and Paul",
+          "date": "June 29"
+        },
+        {
+          "name": "John the Baptist",
+          "canonical": "St John the Baptist (January commemoration)",
+          "date": "January 7"
+        },
+        {
+          "name": "St. Stephen, Head of the Deacons and First Martyr",
+          "canonical": "St Stephen",
+          "date": "January 8"
+        },
+        {
+          "name": "St. George",
+          "canonical": "St George",
+          "date": "April 23"
+        }
+      ]
+    }
+  ]
+}

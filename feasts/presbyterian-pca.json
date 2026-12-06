@@ -1,0 +1,30 @@
+{
+  "slug": "presbyterian-pca",
+  "denomination": "Presbyterian Church in America",
+  "family": "Reformed",
+  "authority": {
+    "document": "The Book of Church Order of the Presbyterian Church in America, Part III: The Directory for the Worship of God",
+    "issuer": "General Assembly of the Presbyterian Church in America",
+    "year": 1973,
+    "url": "https://www.pcaac.org/book-of-church-order/part-3-the-directory-for-the-worship-of-god/",
+    "section": "BCO 48-1 (The Sanctification of the Lord's Day), quoting Westminster Shorter Catechism 58; see also 62-1",
+    "quote": "The fourth commandment requireth the keeping holy to God such set times as he hath appointed in his word; expressly one whole day in seven, to be a holy sabbath to himself."
+  },
+  "binding": "normative",
+  "notes": "Quotes verified from pcaac.org. BCO 62-1: \"The observance of days of fasting and of thanksgiving, as the dispensations of Divine Providence may direct, is both scriptural and rational.\" The PCA has NO official statement for or against Christmas, Easter or a church year, and no ranked list. The PCA Historical Center's annotation of BCO 62 (https://pcahistory.org/bco/dfw/62/01.html) records that the parent church's directory (PCUS 1894) opened with \"There is no day under the gospel commanded to be kept holy, except the Lord's day, which is the Christian Sabbath\", a sentence dropped in the 1929 PCUS revision and never in the PCA text. A secondary source (C. Coldwell, 'The Religious Observance of Christmas and Holy Days in American Presbyterianism', naphtali.com) reports that the PCUS General Assembly declared in 1899 that there is no scriptural warrant for observing Christmas and Easter, renewed in 1903, 1913 and 1916; I did NOT verify the Assembly minutes. From memory (unverified): most of the PCA Directory for Worship is advisory rather than constitutionally binding; the binding force for the Lord's Day comes from WCF 21.7 and the catechisms. Year 1973 is the PCA's adoption of the text (wording dates to PCUS 1929).",
+  "tiers": [
+    {
+      "rank": 1,
+      "tier_name": "The Christian Sabbath",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "the first day of the week / the Lord's Day",
+          "canonical": "Sunday (ordinary)",
+          "date": "every Sunday (first day of the week)"
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

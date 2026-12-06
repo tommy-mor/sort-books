@@ -1,0 +1,100 @@
+{
+  "slug": "coptic",
+  "denomination": "Coptic Orthodox Church of Alexandria",
+  "family": "Oriental Orthodox",
+  "authority": {
+    "document": "Introduction to the Coptic Orthodox Church (Fr. Tadros Y. Malaty), reproduced as 'The Feasts of the Church'",
+    "issuer": "Coptic Orthodox Diocese of Los Angeles, Southern California and Hawaii (text: St. George Coptic Orthodox Church, Alexandria)",
+    "year": 1987,
+    "url": "https://www.lacopts.org/orthodoxy/coptic-orthodox-church/the-feasts-of-the-church/",
+    "section": "The Seven Major Feasts of the Lord; The Seven Minor Feasts of the Lord"
+  },
+  "binding": "customary",
+  "notes": "Feasts are listed in the source's order, which is narrative, not a ranking by importance. Within the major feasts the source singles out Easter: it 'is considered by the Coptic Church as the Feast'. Dates are the Coptic date with the source's approximate Gregorian equivalent; the source prints 'c. January 12' for Cana (Tobah 13), evidently a misprint (Tobah 13 is about January 21). The source separately lists, WITHOUT ranking them against the Lord's feasts: monthly feasts (29th: Annunciation/Nativity/Resurrection; 21st: St Mary; 12th: Archangel Michael); the weekly feast (Sunday); seven feasts of St Mary (annunciation of her birth Misra 7, Nativity Bashans 1, Presentation Kiahk 3, Dormition Tobah 21, Assumption of her body Paoni 21, Zeitoun apparition Baramhat 24, apparition of her body to the Apostles Mesra 16); the Apostles' Feast (Sts Peter and Paul, Abib 5); Nayrouz (Tout 1); two feasts of the Cross (Tout 17, Baramhat 10). Other Coptic sites give slightly different minor-feast lists; copticchurch.net's own 7+7 statement was not retrieved.",
+  "tiers": [
+    {
+      "rank": 1,
+      "tier_name": "The Seven Major Feasts of the Lord",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "The Annunciation",
+          "canonical": "Annunciation",
+          "date": "Baramhat 29 (c. April 7)"
+        },
+        {
+          "name": "The Nativity of Christ (Christmas)",
+          "canonical": "Christmas",
+          "date": "Kiahk 29 (c. January 7)"
+        },
+        {
+          "name": "The Epiphany or the Baptism of Christ",
+          "canonical": "Epiphany",
+          "date": "Tobah 11 (c. January 19)"
+        },
+        {
+          "name": "Palm Sunday",
+          "canonical": "Palm Sunday",
+          "date": "Sunday before Easter"
+        },
+        {
+          "name": "Easter (The Christian Pasch or Passover)",
+          "canonical": "Easter",
+          "date": "movable"
+        },
+        {
+          "name": "Ascension",
+          "canonical": "Ascension",
+          "date": "40th day after Easter (Thursday)"
+        },
+        {
+          "name": "Pentecost",
+          "canonical": "Pentecost",
+          "date": "50th day after Easter"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "tier_name": "The Seven Minor Feasts of the Lord",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "The Circumcision of our Lord",
+          "canonical": "Circumcision of the Lord",
+          "date": "Tobah 6 (c. January 14)"
+        },
+        {
+          "name": "The Entrance of our Lord into the Temple",
+          "canonical": "Presentation of the Lord",
+          "date": "Amshir 8 (c. February 15)"
+        },
+        {
+          "name": "The Escape of the Holy Family to Egypt",
+          "canonical": "Flight into Egypt",
+          "date": "Bashans 24 (c. June 1)"
+        },
+        {
+          "name": "The First Miracle of our Lord Jesus at Cana",
+          "canonical": "Wedding at Cana",
+          "date": "Tobah 13 (source: 'c. January 12')"
+        },
+        {
+          "name": "The Transfiguration of Christ",
+          "canonical": "Transfiguration",
+          "date": "Mesra 13 (c. August 19)"
+        },
+        {
+          "name": "Maundy Thursday",
+          "canonical": "Maundy Thursday",
+          "date": "Thursday of Holy Week"
+        },
+        {
+          "name": "Thomas's Sunday",
+          "canonical": "Thomas Sunday",
+          "date": "Sunday after Easter"
+        }
+      ]
+    }
+  ]
+}

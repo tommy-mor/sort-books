@@ -1,0 +1,234 @@
+{
+  "slug": "anglican-1662",
+  "denomination": "Church of England (Book of Common Prayer 1662)",
+  "family": "Anglican",
+  "authority": {
+    "document": "The Book of Common Prayer (1662)",
+    "issuer": "Church of England",
+    "year": 1662,
+    "url": "https://www.churchofengland.org/liturgy/book-of-common-prayer/rules-order-service",
+    "section": "'A Table of all the Feasts that are to be observed in the Church of England throughout the Year' (Tables and Rules) together with 'Rules to Order the Service'"
+  },
+  "binding": "normative",
+  "notes": "IMPORTANT: the 1662 'Table of all the Feasts' itself is a FLAT, unranked list ('All Sundays in the Year', then the feast days in calendar order, then Monday and Tuesday in Easter Week and in Whitsun Week); 1662 as first issued has no precedence table. The ranking here comes from the six 'Rules to Order the Service' that the Church of England prints with the BCP on its official site; these rules are a later addition to the 1662 book and I could not verify their date or authorising instrument. They distinguish 'greater Holy Days' and 'lesser Holy Days' without defining them on that page; I have ASSUMED greater Holy Days = the days in the 1662 Table of Feasts (the red-letter days) and lesser Holy Days = the remaining (black-letter) calendar entries - this mapping is conventional but not verified from the source. Rule 1: a greater Holy Day falling on Ash Wednesday, Passion Sunday, Palm Sunday or the fourteen days following, Ascension Day, or Whitsunday or the seven days following is transferred (rank 1). Rule 2: on any other Sunday (except also Trinity Sunday) the Sunday service 'may be replaced' by a greater Holy Day or it may be transferred to Tuesday, so greater Holy Days are placed above other Sundays, though the replacement is optional. Rule 3: a lesser Holy Day lapses on any Sunday. The feast-table text was read from a transcription at eskimo.com/~lhowell/bcp1662/info/tables/rules.html (the Table gives no dates; dates are those of the 1662 calendar). 'St. Peter the Apostle' (June 29) is given canonical 'Sts Peter and Paul' for merging although 1662 names Peter only. Ascension Day and Monday/Tuesday of Easter and Whitsun weeks are in the Table of Feasts but fall under rank 1 here. No ordering within tiers.",
+  "tiers": [
+    {
+      "rank": 1,
+      "tier_name": "Days on which a greater Holy Day must be transferred",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Ash Wednesday",
+          "canonical": "Ash Wednesday",
+          "date": "movable"
+        },
+        {
+          "name": "Passion Sunday",
+          "canonical": "Passion Sunday (Fifth Sunday of Lent)",
+          "date": "movable"
+        },
+        {
+          "name": "Palm Sunday",
+          "canonical": "Palm Sunday",
+          "date": "movable"
+        },
+        {
+          "name": "The fourteen days following Palm Sunday (Holy Week)",
+          "canonical": "Weekday of Holy Week",
+          "date": "movable"
+        },
+        {
+          "name": "Good Friday",
+          "canonical": "Good Friday",
+          "date": "movable"
+        },
+        {
+          "name": "Easter Day",
+          "canonical": "Easter",
+          "date": "movable"
+        },
+        {
+          "name": "Days of Easter Week",
+          "canonical": "Day within the Octave of Easter",
+          "date": "movable"
+        },
+        {
+          "name": "Easter 1 (First Sunday after Easter)",
+          "canonical": "Thomas Sunday",
+          "date": "movable"
+        },
+        {
+          "name": "Ascension Day",
+          "canonical": "Ascension",
+          "date": "movable"
+        },
+        {
+          "name": "Whitsunday",
+          "canonical": "Pentecost",
+          "date": "movable"
+        },
+        {
+          "name": "The seven days following Whitsunday",
+          "canonical": "Day within the Octave of Pentecost",
+          "date": "movable"
+        },
+        {
+          "name": "Trinity Sunday",
+          "canonical": "Trinity Sunday",
+          "date": "movable"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "tier_name": "Greater Holy Days (assumed: the Table of Feasts)",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "The Circumcision of our Lord Jesus Christ",
+          "canonical": "Holy Name of Jesus",
+          "date": "January 1"
+        },
+        {
+          "name": "The Epiphany",
+          "canonical": "Epiphany",
+          "date": "January 6"
+        },
+        {
+          "name": "The Conversion of St. Paul",
+          "canonical": "Conversion of St Paul",
+          "date": "January 25"
+        },
+        {
+          "name": "The Purification of the Blessed Virgin",
+          "canonical": "Presentation of the Lord",
+          "date": "February 2"
+        },
+        {
+          "name": "St. Matthias the Apostle",
+          "canonical": "St Matthias",
+          "date": "February 24"
+        },
+        {
+          "name": "The Annunciation of the Blessed Virgin",
+          "canonical": "Annunciation",
+          "date": "March 25"
+        },
+        {
+          "name": "St. Mark the Evangelist",
+          "canonical": "St Mark",
+          "date": "April 25"
+        },
+        {
+          "name": "St. Philip and St. James the Apostles",
+          "canonical": "Sts Philip and James",
+          "date": "May 1"
+        },
+        {
+          "name": "St. Barnabas",
+          "canonical": "St Barnabas",
+          "date": "June 11"
+        },
+        {
+          "name": "The Nativity of St. John Baptist",
+          "canonical": "Nativity of St John the Baptist",
+          "date": "June 24"
+        },
+        {
+          "name": "St. Peter the Apostle",
+          "canonical": "Sts Peter and Paul",
+          "date": "June 29"
+        },
+        {
+          "name": "St. James the Apostle",
+          "canonical": "St James the Greater",
+          "date": "July 25"
+        },
+        {
+          "name": "St. Bartholomew the Apostle",
+          "canonical": "St Bartholomew",
+          "date": "August 24"
+        },
+        {
+          "name": "St. Matthew the Apostle",
+          "canonical": "St Matthew",
+          "date": "September 21"
+        },
+        {
+          "name": "St. Michael and all Angels",
+          "canonical": "St Michael and All Angels / Archangels",
+          "date": "September 29"
+        },
+        {
+          "name": "St. Luke the Evangelist",
+          "canonical": "St Luke",
+          "date": "October 18"
+        },
+        {
+          "name": "St. Simon and St. Jude, Apostles",
+          "canonical": "Sts Simon and Jude",
+          "date": "October 28"
+        },
+        {
+          "name": "All Saints",
+          "canonical": "All Saints",
+          "date": "November 1"
+        },
+        {
+          "name": "St. Andrew the Apostle",
+          "canonical": "St Andrew",
+          "date": "November 30"
+        },
+        {
+          "name": "St. Thomas the Apostle",
+          "canonical": "St Thomas the Apostle",
+          "date": "December 21"
+        },
+        {
+          "name": "The Nativity of our Lord",
+          "canonical": "Christmas",
+          "date": "December 25"
+        },
+        {
+          "name": "St. Stephen the Martyr",
+          "canonical": "St Stephen",
+          "date": "December 26"
+        },
+        {
+          "name": "St. John the Evangelist",
+          "canonical": "St John the Evangelist",
+          "date": "December 27"
+        },
+        {
+          "name": "The Holy Innocents",
+          "canonical": "Holy Innocents",
+          "date": "December 28"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "tier_name": "Other Sundays",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "All Sundays in the Year (other than those in rank 1)",
+          "canonical": "Sunday (ordinary)",
+          "date": "movable (weekly)"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "tier_name": "Lesser Holy Days",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Lesser Holy Days (assumed: black-letter days of the Calendar)",
+          "canonical": "Commemorations",
+          "date": "various"
+        }
+      ]
+    }
+  ]
+}

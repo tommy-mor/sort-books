@@ -1,0 +1,34 @@
+{
+  "slug": "churches-of-christ",
+  "denomination": "Churches of Christ (a cappella, Stone-Campbell Restoration Movement)",
+  "family": "Restorationist",
+  "authority": {
+    "document": "'The Celebration of Christmas: Should It Be The Work Of The Church?' (Executable Outlines topical sermon outline)",
+    "issuer": "Mark A. Copeland, a Churches of Christ preacher (an individual; there is no denominational issuer)",
+    "year": 2009,
+    "url": "https://www.ccel.org/contrib/exec_outlines/top/xmas.htm",
+    "section": "Introduction, point 2",
+    "quote": "Most churches of Christ still do not have annual observances of Christ's birth"
+  },
+  "binding": "customary",
+  "notes": "There is NO official position: Churches of Christ have no headquarters, creed, synod or confession, and every congregation is autonomous, so no document can be authoritative for the fellowship. The quote (verified) is one preacher's description of prevailing practice and is offered only as evidence of custom. The customary pattern (general knowledge of the tradition, supported by the outline and by press descriptions found in search results, not by any binding text): the first day of the week with the Lord's Supper every Sunday is the only observance, on the principle that the New Testament authorizes no annual holy days; Christmas and Easter are traditionally not kept as religious observances by the congregation, though members commonly keep them as family/secular holidays, and a growing number of congregations now mark them. The 'rejected' list therefore records traditional custom, not a ruling. Year 2009 is the copyright date shown on the outline page.",
+  "tiers": [
+    {
+      "rank": 1,
+      "tier_name": "The first day of the week (weekly Lord's Supper)",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "the first day of the week / the Lord's day",
+          "canonical": "Sunday (ordinary)",
+          "date": "every Sunday (first day of the week)"
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    "Christmas",
+    "Easter",
+    "ALL other holy days"
+  ]
+}

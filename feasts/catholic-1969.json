@@ -1,0 +1,524 @@
+{
+  "slug": "catholic-1969",
+  "denomination": "Roman Catholic (Roman Rite, ordinary form)",
+  "family": "Catholic",
+  "authority": {
+    "document": "Universal Norms on the Liturgical Year and the Calendar (Normae universales de anno liturgico et de calendario), approved by the motu proprio Mysterii Paschalis; Table of Liturgical Days according to their order of precedence",
+    "issuer": "Pope Paul VI / Sacred Congregation of Rites",
+    "year": 1969,
+    "url": "https://www.liturgyoffice.org.uk/Calendar/Info/GNLY.pdf",
+    "section": "no. 59 (Table of Liturgical Days); nos. 19, 25, 37-38 for dates"
+  },
+  "binding": "normative",
+  "notes": "Table text taken verbatim from the English translation (ICEL 2010, as printed in the current Roman Missal) hosted by the Liturgy Office of the Bishops' Conference of England and Wales; this is the current amended wording, not the 1969 first printing. The source table has exactly 13 numbers in three groups (I: nos. 1-4, II: nos. 5-9, III: nos. 10-13). Each tier carries 'source_number' = the table's own number. 'rank' here is sequential 1-16, NOT the source number, because source no. 3 is split into four consecutive tiers (ranks 3-6) following the order in which the table words it: solemnities 'of the Lord, of the Blessed Virgin Mary or of Saints', then All Souls on its own line. That sub-ordering inside no. 3 is the document's listing order, not an explicitly stated rule of precedence; collapse ranks 3-6 into one equal tier if you want only what the text strictly asserts. (Wikipedia, citing a 2022 responsum of the Congregation for Divine Worship that I did not open, reports that when Sacred Heart and the Nativity of John the Baptist coincided in 2022 the Sacred Heart was kept, which is consistent with Lord-before-Saints.) Rank 1: the table names only 'The Paschal Triduum'; it is expanded into its component days per no. 19 of the same Norms so that 'Easter' can be merged. Rank 2 lists the days in the document's order but they are equal in rank (ordered_within false). Lettered items in nos. 4, 8 and 11 are given in the source's a, b, c order (ordered_within true). Individual solemnities and feasts (ranks 3-5, 8, 10) are NOT named in the table; they were expanded from the current General Roman Calendar using Wikipedia's 'General Roman Calendar' list (not checked line by line against the Missal). Assigning each solemnity to 'of the Lord' / 'of the BVM' / 'of Saints' and each feast to 'of the Lord' is my classification from the titles, not something the table states. In particular the Dedication of the Lateran Basilica (9 Nov) is placed with Feasts of the Lord because it is celebrated in place of a Sunday in Ordinary Time, as liturgical ordos treat it; this was not verified from a primary text. Individual memorials are deliberately not listed. Norms no. 5 separately states that Sundays of Advent, Lent and Easter take precedence over all feasts of the Lord and all solemnities.",
+  "tiers": [
+    {
+      "rank": 1,
+      "tier_name": "No. 1 (Group I): The Paschal Triduum of the Passion and Resurrection of the Lord",
+      "ordered_within": false,
+      "source_number": 1,
+      "feasts": [
+        {
+          "name": "The Paschal Triduum of the Passion and Resurrection of the Lord: evening Mass of the Lord's Supper (Holy Thursday)",
+          "canonical": "Holy Thursday",
+          "date": "Thursday before Easter (evening)"
+        },
+        {
+          "name": "The Paschal Triduum of the Passion and Resurrection of the Lord: Friday of the Passion of the Lord",
+          "canonical": "Good Friday",
+          "date": "Friday before Easter"
+        },
+        {
+          "name": "The Paschal Triduum of the Passion and Resurrection of the Lord: Holy Saturday / Easter Vigil",
+          "canonical": "Holy Saturday / Easter Vigil",
+          "date": "Saturday before Easter"
+        },
+        {
+          "name": "The Paschal Triduum of the Passion and Resurrection of the Lord: Sunday of the Lord's Resurrection",
+          "canonical": "Easter",
+          "date": "Easter Sunday (movable)"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "tier_name": "No. 2 (Group I): Nativity, Epiphany, Ascension, Pentecost; Sundays of Advent, Lent, Easter; Ash Wednesday; Holy Week weekdays; Easter Octave",
+      "ordered_within": false,
+      "source_number": 2,
+      "feasts": [
+        {
+          "name": "The Nativity of the Lord",
+          "canonical": "Christmas",
+          "date": "25 December"
+        },
+        {
+          "name": "the Epiphany",
+          "canonical": "Epiphany",
+          "date": "6 January (or the Sunday between 2 and 8 January where not a holy day of obligation)"
+        },
+        {
+          "name": "the Ascension",
+          "canonical": "Ascension",
+          "date": "40th day of Easter (Thursday), or 7th Sunday of Easter where transferred"
+        },
+        {
+          "name": "Pentecost",
+          "canonical": "Pentecost",
+          "date": "50th day of Easter (Sunday)"
+        },
+        {
+          "name": "Sundays of Advent",
+          "canonical": "Sunday of Advent",
+          "date": "four Sundays before Christmas"
+        },
+        {
+          "name": "Sundays of Lent",
+          "canonical": "Sunday of Lent",
+          "date": "Sundays of Lent incl. Palm Sunday"
+        },
+        {
+          "name": "Sundays of Easter",
+          "canonical": "Sunday of Easter season",
+          "date": "Sundays of Easter Time"
+        },
+        {
+          "name": "Ash Wednesday",
+          "canonical": "Ash Wednesday",
+          "date": "Wednesday beginning Lent"
+        },
+        {
+          "name": "Weekdays of Holy Week from Monday up to and including Thursday",
+          "canonical": "Weekday of Holy Week",
+          "date": "Monday-Thursday of Holy Week"
+        },
+        {
+          "name": "Days within the Octave of Easter",
+          "canonical": "Day within the Octave of Easter",
+          "date": "Monday-Saturday after Easter Sunday"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "tier_name": "No. 3 (Group I), first part: Solemnities of the Lord inscribed in the General Calendar",
+      "ordered_within": false,
+      "source_number": 3,
+      "feasts": [
+        {
+          "name": "The Annunciation of the Lord",
+          "canonical": "Annunciation",
+          "date": "25 March"
+        },
+        {
+          "name": "The Most Holy Trinity",
+          "canonical": "Trinity Sunday",
+          "date": "First Sunday after Pentecost"
+        },
+        {
+          "name": "The Most Holy Body and Blood of Christ",
+          "canonical": "Corpus Christi",
+          "date": "Thursday after Trinity Sunday (or following Sunday where transferred)"
+        },
+        {
+          "name": "The Most Sacred Heart of Jesus",
+          "canonical": "Sacred Heart of Jesus",
+          "date": "Friday after the Second Sunday after Pentecost"
+        },
+        {
+          "name": "Our Lord Jesus Christ, King of the Universe",
+          "canonical": "Christ the King",
+          "date": "Last Sunday in Ordinary Time"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "tier_name": "No. 3 (Group I), second part: Solemnities of the Blessed Virgin Mary inscribed in the General Calendar",
+      "ordered_within": false,
+      "source_number": 3,
+      "feasts": [
+        {
+          "name": "Mary, the Holy Mother of God",
+          "canonical": "Mary, Mother of God",
+          "date": "1 January"
+        },
+        {
+          "name": "The Assumption of the Blessed Virgin Mary",
+          "canonical": "Assumption / Dormition of Mary",
+          "date": "15 August"
+        },
+        {
+          "name": "The Immaculate Conception of the Blessed Virgin Mary",
+          "canonical": "Immaculate Conception",
+          "date": "8 December"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "tier_name": "No. 3 (Group I), third part: Solemnities of Saints inscribed in the General Calendar",
+      "ordered_within": false,
+      "source_number": 3,
+      "feasts": [
+        {
+          "name": "Saint Joseph, Spouse of the Blessed Virgin Mary",
+          "canonical": "St Joseph",
+          "date": "19 March"
+        },
+        {
+          "name": "The Nativity of Saint John the Baptist",
+          "canonical": "Nativity of St John the Baptist",
+          "date": "24 June"
+        },
+        {
+          "name": "Saints Peter and Paul, Apostles",
+          "canonical": "Sts Peter and Paul",
+          "date": "29 June"
+        },
+        {
+          "name": "All Saints",
+          "canonical": "All Saints",
+          "date": "1 November"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "tier_name": "No. 3 (Group I), last line: The Commemoration of All the Faithful Departed",
+      "ordered_within": false,
+      "source_number": 3,
+      "feasts": [
+        {
+          "name": "The Commemoration of All the Faithful Departed",
+          "canonical": "All Souls",
+          "date": "2 November"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "tier_name": "No. 4 (Group I): Proper Solemnities",
+      "ordered_within": true,
+      "source_number": 4,
+      "feasts": [
+        {
+          "name": "a. The Solemnity of the principal Patron of the place, city or state",
+          "canonical": "Proper solemnity: principal patron of the place, city or state",
+          "date": "varies"
+        },
+        {
+          "name": "b. The Solemnity of the dedication and of the anniversary of the dedication of one's own church",
+          "canonical": "Proper solemnity: dedication / anniversary of dedication of one's own church",
+          "date": "varies"
+        },
+        {
+          "name": "c. The Solemnity of the Title of one's own church",
+          "canonical": "Proper solemnity: title of one's own church",
+          "date": "varies"
+        },
+        {
+          "name": "d. The Solemnity either of the Title or of the Founder or of the principal Patron of an Order or Congregation",
+          "canonical": "Proper solemnity: title, founder or principal patron of a religious order or congregation",
+          "date": "varies"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "tier_name": "No. 5 (Group II): Feasts of the Lord inscribed in the General Calendar",
+      "ordered_within": false,
+      "source_number": 5,
+      "feasts": [
+        {
+          "name": "The Baptism of the Lord",
+          "canonical": "Baptism of the Lord",
+          "date": "Sunday after 6 January"
+        },
+        {
+          "name": "The Presentation of the Lord",
+          "canonical": "Presentation of the Lord / Candlemas",
+          "date": "2 February"
+        },
+        {
+          "name": "The Transfiguration of the Lord",
+          "canonical": "Transfiguration",
+          "date": "6 August"
+        },
+        {
+          "name": "The Exaltation of the Holy Cross",
+          "canonical": "Exaltation of the Holy Cross",
+          "date": "14 September"
+        },
+        {
+          "name": "The Dedication of the Lateran Basilica",
+          "canonical": "Dedication of the Lateran Basilica",
+          "date": "9 November"
+        },
+        {
+          "name": "The Holy Family of Jesus, Mary and Joseph",
+          "canonical": "Holy Family",
+          "date": "Sunday within the Octave of Christmas, or 30 December if there is no such Sunday"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "tier_name": "No. 6 (Group II): Sundays of Christmas Time and the Sundays in Ordinary Time",
+      "ordered_within": false,
+      "source_number": 6,
+      "feasts": [
+        {
+          "name": "Sundays of Christmas Time",
+          "canonical": "Sunday of Christmas season",
+          "date": "Sundays between 25 December and the Baptism of the Lord"
+        },
+        {
+          "name": "Sundays in Ordinary Time",
+          "canonical": "Sunday (ordinary)",
+          "date": "Sundays in Ordinary Time"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "tier_name": "No. 7 (Group II): Feasts of the Blessed Virgin Mary and of the Saints in the General Calendar",
+      "ordered_within": false,
+      "source_number": 7,
+      "feasts": [
+        {
+          "name": "The Conversion of Saint Paul the Apostle",
+          "canonical": "Conversion of St Paul",
+          "date": "25 January"
+        },
+        {
+          "name": "The Chair of Saint Peter the Apostle",
+          "canonical": "Chair of St Peter",
+          "date": "22 February"
+        },
+        {
+          "name": "Saint Mark, Evangelist",
+          "canonical": "St Mark",
+          "date": "25 April"
+        },
+        {
+          "name": "Saints Philip and James, Apostles",
+          "canonical": "Sts Philip and James",
+          "date": "3 May"
+        },
+        {
+          "name": "Saint Matthias, Apostle",
+          "canonical": "St Matthias",
+          "date": "14 May"
+        },
+        {
+          "name": "The Visitation of the Blessed Virgin Mary",
+          "canonical": "Visitation of Mary",
+          "date": "31 May"
+        },
+        {
+          "name": "Saint Thomas, Apostle",
+          "canonical": "St Thomas the Apostle",
+          "date": "3 July"
+        },
+        {
+          "name": "Saint Mary Magdalene",
+          "canonical": "St Mary Magdalene",
+          "date": "22 July"
+        },
+        {
+          "name": "Saint James, Apostle",
+          "canonical": "St James the Greater",
+          "date": "25 July"
+        },
+        {
+          "name": "Saint Lawrence, Deacon and Martyr",
+          "canonical": "St Lawrence",
+          "date": "10 August"
+        },
+        {
+          "name": "Saint Bartholomew, Apostle",
+          "canonical": "St Bartholomew",
+          "date": "24 August"
+        },
+        {
+          "name": "The Nativity of the Blessed Virgin Mary",
+          "canonical": "Nativity of Mary",
+          "date": "8 September"
+        },
+        {
+          "name": "Saint Matthew, Apostle and Evangelist",
+          "canonical": "St Matthew",
+          "date": "21 September"
+        },
+        {
+          "name": "Saints Michael, Gabriel and Raphael, Archangels",
+          "canonical": "St Michael and All Angels / Archangels",
+          "date": "29 September"
+        },
+        {
+          "name": "Saint Luke, Evangelist",
+          "canonical": "St Luke",
+          "date": "18 October"
+        },
+        {
+          "name": "Saints Simon and Jude, Apostles",
+          "canonical": "Sts Simon and Jude",
+          "date": "28 October"
+        },
+        {
+          "name": "Saint Andrew, Apostle",
+          "canonical": "St Andrew",
+          "date": "30 November"
+        },
+        {
+          "name": "Saint Stephen, the First Martyr",
+          "canonical": "St Stephen",
+          "date": "26 December"
+        },
+        {
+          "name": "Saint John, Apostle and Evangelist",
+          "canonical": "St John the Evangelist",
+          "date": "27 December"
+        },
+        {
+          "name": "The Holy Innocents, Martyrs",
+          "canonical": "Holy Innocents",
+          "date": "28 December"
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "tier_name": "No. 8 (Group II): Proper Feasts",
+      "ordered_within": true,
+      "source_number": 8,
+      "feasts": [
+        {
+          "name": "a. The Feast of the principal Patron of the diocese",
+          "canonical": "Proper feast: principal patron of the diocese",
+          "date": "varies"
+        },
+        {
+          "name": "b. The Feast of the anniversary of the dedication of the cathedral church",
+          "canonical": "Proper feast: anniversary of dedication of the cathedral",
+          "date": "varies"
+        },
+        {
+          "name": "c. The Feast of the principal Patron of a region or province, or a country, or of a wider territory",
+          "canonical": "Proper feast: principal patron of a region, province, country or wider territory",
+          "date": "varies"
+        },
+        {
+          "name": "d. The Feast of the Title, Founder, or principal Patron of an Order or Congregation and of a religious province",
+          "canonical": "Proper feast: title, founder or principal patron of a religious order, congregation or province",
+          "date": "varies"
+        },
+        {
+          "name": "e. Other Feasts proper to an individual church",
+          "canonical": "Proper feast: other feasts proper to an individual church",
+          "date": "varies"
+        },
+        {
+          "name": "f. Other Feasts inscribed in the Calendar of each diocese or Order or Congregation",
+          "canonical": "Proper feast: other feasts in a diocesan or religious calendar",
+          "date": "varies"
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "tier_name": "No. 9 (Group II): Weekdays of Advent 17-24 December; days within the Octave of Christmas; weekdays of Lent",
+      "ordered_within": false,
+      "source_number": 9,
+      "feasts": [
+        {
+          "name": "Weekdays of Advent from 17 December up to and including 24 December",
+          "canonical": "Weekday of late Advent (17-24 December)",
+          "date": "17-24 December"
+        },
+        {
+          "name": "Days within the Octave of Christmas",
+          "canonical": "Day within the Octave of Christmas",
+          "date": "26-31 December (days not otherwise ranked)"
+        },
+        {
+          "name": "Weekdays of Lent",
+          "canonical": "Weekday of Lent",
+          "date": "weekdays of Lent"
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "tier_name": "No. 10 (Group III): Obligatory Memorials in the General Calendar",
+      "ordered_within": false,
+      "source_number": 10,
+      "feasts": [
+        {
+          "name": "Obligatory Memorials in the General Calendar",
+          "canonical": "Obligatory memorials",
+          "date": "various"
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "tier_name": "No. 11 (Group III): Proper Obligatory Memorials",
+      "ordered_within": true,
+      "source_number": 11,
+      "feasts": [
+        {
+          "name": "a. The Memorial of a secondary Patron of the place, diocese, region, or religious province",
+          "canonical": "Proper obligatory memorial: secondary patron",
+          "date": "varies"
+        },
+        {
+          "name": "b. Other Obligatory Memorials inscribed in the Calendar of each diocese, or Order or Congregation",
+          "canonical": "Proper obligatory memorial: other",
+          "date": "varies"
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "tier_name": "No. 12 (Group III): Optional Memorials",
+      "ordered_within": false,
+      "source_number": 12,
+      "feasts": [
+        {
+          "name": "Optional Memorials",
+          "canonical": "Optional memorials",
+          "date": "various"
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "tier_name": "No. 13 (Group III): Other weekdays",
+      "ordered_within": false,
+      "source_number": 13,
+      "feasts": [
+        {
+          "name": "Weekdays of Advent up to and including 16 December",
+          "canonical": "Weekday of early Advent (to 16 December)",
+          "date": "to 16 December"
+        },
+        {
+          "name": "Weekdays of Christmas Time from 2 January until the Saturday after the Epiphany",
+          "canonical": "Weekday of Christmas season",
+          "date": "2 January to Saturday after Epiphany"
+        },
+        {
+          "name": "Weekdays of the Easter Time from Monday after the Octave of Easter up to and including the Saturday before Pentecost",
+          "canonical": "Weekday of Easter season",
+          "date": "Monday after Easter Octave to Saturday before Pentecost"
+        },
+        {
+          "name": "Weekdays in Ordinary Time",
+          "canonical": "Weekday (ordinary)",
+          "date": "weekdays in Ordinary Time"
+        }
+      ]
+    }
+  ]
+}

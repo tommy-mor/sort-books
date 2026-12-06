@@ -1,0 +1,30 @@
+{
+  "slug": "presbyterian-opc-2011",
+  "denomination": "Orthodox Presbyterian Church",
+  "family": "Reformed",
+  "authority": {
+    "document": "The Directory for the Public Worship of God (Book of Church Order of the OPC)",
+    "issuer": "General Assembly of the Orthodox Presbyterian Church",
+    "year": 2011,
+    "url": "https://www.opc.org/BCO/DPW.html",
+    "section": "Chapter V, Special Occasions of Public Worship (opening paragraph)",
+    "quote": "Under the gospel, we are commanded to keep no other particular day holy, except the Lord's Day. Nevertheless, God's people may observe special occasions as the dispensations of God's providence administer cause and opportunity."
+  },
+  "binding": "normative",
+  "notes": "Quote verified from opc.org. The year 2011 (when the revised Directory took effect) is from memory and was not confirmed on the page. The 'special occasions' the chapter goes on to regulate are days of prayer and fasting and days of thanksgiving called as providence directs, not fixed annual feasts. Unlike the 1645 Westminster Directory, the OPC text does not say festival days 'are not to be continued'; it neither lists nor forbids Christmas, Easter, etc., so nothing is entered under 'rejected'. The OPC also subscribes WCF 21.7 (Lord's Day as Christian Sabbath).",
+  "tiers": [
+    {
+      "rank": 1,
+      "tier_name": "The only day commanded to be kept holy",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "the Lord's Day",
+          "canonical": "Sunday (ordinary)",
+          "date": "every Sunday (first day of the week)"
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}

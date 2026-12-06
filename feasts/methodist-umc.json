@@ -1,0 +1,147 @@
+{
+  "slug": "methodist-umc",
+  "denomination": "The United Methodist Church",
+  "family": "Methodist",
+  "authority": {
+    "document": "The United Methodist Book of Worship",
+    "issuer": "The United Methodist Church (General Conference); United Methodist Publishing House",
+    "year": 1992,
+    "url": "https://www.umcdiscipleship.org/book-of-worship/the-calendar",
+    "section": "'The Calendar' and 'Special Sundays of The United Methodist Church' (https://www.umcdiscipleship.org/book-of-worship/special-sundays-of-the-united-methodist-church)"
+  },
+  "binding": "customary",
+  "notes": "The Book of Worship calendar is a season-by-season list with NO tiers or classes of feast. Only two ranking statements were found in the official online text: (1) a footnote to the calendar - 'The Great Three Days from sunset Holy Thursday to sunset Easter Day are a unity - the climax of the Christian year' - which I have encoded as rank 1 (this is a statement of pre-eminence, not a rubric of liturgical precedence; treat as weak); (2) 'Special Sundays ... should never take precedence over the particular day in the Christian year' (rank 3 below every calendar day). Rank 2 simply lists the remaining named days of the calendar in calendar order; they are not ranked against one another, and ordinary Sundays are not ranked below the named days by the source (all are 'days in the Christian year'). The 'Colors' section calls Baptism of the Lord, Transfiguration, Trinity, All Saints and Christ the King 'festive days'. The lectionary and calendar are described by the book as 'for voluntary use', hence 'customary'. The special-Sundays list online was modified in 2013 by Discipleship Ministries.",
+  "tiers": [
+    {
+      "rank": 1,
+      "tier_name": "The Great Three Days (climax of the Christian year)",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Holy Thursday",
+          "canonical": "Maundy Thursday",
+          "date": "movable"
+        },
+        {
+          "name": "Good Friday",
+          "canonical": "Good Friday",
+          "date": "movable"
+        },
+        {
+          "name": "Holy Saturday",
+          "canonical": "Holy Saturday / Easter Vigil",
+          "date": "movable"
+        },
+        {
+          "name": "Resurrection of the Lord (Easter Eve, Easter Day, Easter Evening)",
+          "canonical": "Easter",
+          "date": "movable"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "tier_name": "Other days of the Christian year (The Calendar)",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Nativity of the Lord (Christmas Eve, Christmas Day)",
+          "canonical": "Christmas",
+          "date": "December 25"
+        },
+        {
+          "name": "New Year's Eve or New Year's Day",
+          "canonical": "New Year's Day",
+          "date": "December 31 / January 1"
+        },
+        {
+          "name": "Epiphany of the Lord",
+          "canonical": "Epiphany",
+          "date": "January 6"
+        },
+        {
+          "name": "First Sunday after the Epiphany (Baptism of the Lord)",
+          "canonical": "Baptism of the Lord",
+          "date": "movable"
+        },
+        {
+          "name": "Last Sunday after the Epiphany (Transfiguration Sunday)",
+          "canonical": "Transfiguration",
+          "date": "movable"
+        },
+        {
+          "name": "Ash Wednesday",
+          "canonical": "Ash Wednesday",
+          "date": "movable"
+        },
+        {
+          "name": "Sixth Sunday in Lent (Passion/Palm Sunday)",
+          "canonical": "Palm Sunday",
+          "date": "movable"
+        },
+        {
+          "name": "Ascension of the Lord",
+          "canonical": "Ascension",
+          "date": "movable"
+        },
+        {
+          "name": "Day of Pentecost",
+          "canonical": "Pentecost",
+          "date": "movable"
+        },
+        {
+          "name": "First Sunday after Pentecost (Trinity Sunday)",
+          "canonical": "Trinity Sunday",
+          "date": "movable"
+        },
+        {
+          "name": "All Saints",
+          "canonical": "All Saints",
+          "date": "November 1 or first Sunday in November"
+        },
+        {
+          "name": "Thanksgiving",
+          "canonical": "Thanksgiving Day (US)",
+          "date": "fourth Thursday in November"
+        },
+        {
+          "name": "Last Sunday after Pentecost (Christ the King/Reign of Christ Sunday)",
+          "canonical": "Christ the King",
+          "date": "movable"
+        },
+        {
+          "name": "Sundays of Advent",
+          "canonical": "Sunday of Advent",
+          "date": "movable"
+        },
+        {
+          "name": "Sundays in Lent",
+          "canonical": "Sunday of Lent",
+          "date": "movable"
+        },
+        {
+          "name": "Sundays of Easter",
+          "canonical": "Sunday of Easter season",
+          "date": "movable"
+        },
+        {
+          "name": "Sundays after the Epiphany and after Pentecost (Ordinary Time)",
+          "canonical": "Sunday (ordinary)",
+          "date": "movable (weekly)"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "tier_name": "Special Sundays of The United Methodist Church",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Special Sundays (Human Relations Day, One Great Hour of Sharing, Native American Awareness Sunday, Heritage Sunday, Peace with Justice Sunday, Christian Education Sunday, Golden Cross Sunday, Rural Life Sunday, World Communion Sunday, Laity Sunday, United Methodist Student Day)",
+          "canonical": "Denominational special Sundays",
+          "date": "various"
+        }
+      ]
+    }
+  ]
+}

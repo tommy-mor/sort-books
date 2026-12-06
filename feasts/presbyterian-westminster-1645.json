@@ -1,0 +1,32 @@
+{
+  "slug": "presbyterian-westminster-1645",
+  "denomination": "Presbyterian (Westminster Assembly; Church of Scotland and churches descended from it)",
+  "family": "Reformed",
+  "authority": {
+    "document": "A Directory for the Publick Worship of God",
+    "issuer": "Westminster Assembly of Divines; established by ordinance of the English Parliament (January 1645) and adopted by the General Assembly of the Church of Scotland (February 1645)",
+    "year": 1645,
+    "url": "https://thewestminsterstandard.org/directory-for-the-publick-worship-of-god/",
+    "section": "An Appendix, Touching Days and Places for Publick Worship",
+    "quote": "There is no day commanded in scripture to be kept holy under the gospel but the Lord's day, which is the Christian Sabbath. Festival days, vulgarly called Holy-days, having no warrant in the word of God, are not to be continued."
+  },
+  "binding": "normative",
+  "notes": "Quote verified against the Directory text online (two independent transcriptions). The appendix continues: \"Nevertheless, it is lawful and necessary, upon special emergent occasions, to separate a day or days for publick fasting or thanksgiving, as the several eminent and extraordinary dispensations of God's providence shall administer cause and opportunity to his people.\" Those occasional fast/thanksgiving days are not fixed feasts and are not holy days, so they are not listed as a tier. Westminster Confession of Faith 21.7 (1646; text checked at https://www.opc.org/wcf.html) gives the positive half only: God \"hath particularly appointed one day in seven, for a Sabbath, to be kept holy unto him ... the first day of the week, which, in Scripture, is called the Lord's day, and is to be continued to the end of the world, as the Christian Sabbath.\" WCF 21.5 adds \"solemn fastings, and thanksgivings upon special occasions\" as parts of worship. The Confession itself does not contain the words abolishing festival days; that is in the Directory. Normative in 1645; the Directory is no longer enforced as law in most modern Presbyterian bodies (see presbyterian-opc-2011, presbyterian-pca, presbyterian-pcusa-2018).",
+  "tiers": [
+    {
+      "rank": 1,
+      "tier_name": "The only day commanded to be kept holy",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "the Lord's day, which is the Christian Sabbath",
+          "canonical": "Sunday (ordinary)",
+          "date": "every Sunday (first day of the week)"
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    "ALL other holy days"
+  ]
+}

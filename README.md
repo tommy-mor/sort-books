@@ -63,3 +63,18 @@ wasm to snapshot every sentence's rank and score, and draws:
 
 Snapshots wrap across texture rows, so item count is not limited by the GPU's
 texture width.
+
+## Which denomination are the models?
+
+- `feasts/` — 37 official rankings of Christian feasts (one JSON per list, with the
+  authority, section, URL and notes on anything unverified). `analysis/feasts.py`
+  turns them into 2:1 pairwise votes and merges them with rank centrality
+  (`feasts/_merged.json`).
+- `scripts/feasts.sh` has six decision models rank the 51 shared feasts, unhinted and
+  as eight denominational personas; `analysis/feastmodels.py` scores them against
+  each church's list.
+- `scripts/denoms.sh` has every model answer one shared schedule of New Testament
+  verse pairs (`--pairs-from`) unhinted, as each persona, and as an atheist;
+  `analysis/denoms.py` compares them pair by pair.
+
+Analysis scripts run from the repo root: `uv run --with numpy --with scipy python analysis/denoms.py`.

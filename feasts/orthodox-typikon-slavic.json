@@ -1,0 +1,244 @@
+{
+  "slug": "orthodox-typikon-slavic",
+  "denomination": "Eastern Orthodox Church - Slavic (Russian) Typikon usage, as used by the Orthodox Church in America and Russian Orthodox Church",
+  "family": "Eastern Orthodox",
+  "authority": {
+    "document": "Typikon, chapter 47 (feast signs), as summarised in 'Classes (Ranks) of Feasts'",
+    "issuer": "Orthodox Church in America, Department of Liturgical Music and Translations",
+    "year": null,
+    "url": "https://oca.org/liturgics/outlines/classes-of-feasts",
+    "section": "Classes (Ranks) of Feasts I-VI"
+  },
+  "binding": "normative",
+  "notes": "Ranks and symbols per the OCA outline: I Great Feast (red cross in circle); II Vigil (red cross over half-circle); III Polyeleos (red cross); IV Great Doxology (three red dots in incomplete red circle); V Six Stichera (three black dots in incomplete black circle); VI Ordinary day (no sign). The OCA page puts in rank I 'the Twelve Great Feasts, all Sundays of the year' plus Circumcision, Nativity of the Baptist, Peter and Paul, Beheading of the Baptist; it does not enumerate the Twelve (taken from oca.org 'The Church Year') and does not mention Pascha, which is placed above as 'feast of feasts' on the authority of that OCA text. Protection (Pokrov, Oct 1) is NOT in the OCA list; it is added from Russian sources (azbyka.ru 'Znaki prazdnikov' citing Typikon ch. 47; A. Kashkin, 'Ustav pravoslavnogo bogosluzheniya': five great non-twelve feasts) - patriarchia.ru itself was not consulted. All of rank I share one typikon sign, so they are given as equal here, although in practice feasts of the Lord displace the Sunday office while the others are combined with it (see orthodox-antiochian-classes.json). Rank II-III feasts are only the examples named by the OCA page (St Herman, St Innocent and St Tikhon are OCA-specific; patronal feasts of any church also rank as vigil). Rank IV examples come from azbyka.ru (partial list; it also lists leave-takings of Pascha and of the twelve feasts), with dates supplied from the standard calendar. No named examples were verified for rank V. Dates are church-calendar (Julian/Revised Julian) dates.",
+  "tiers": [
+    {
+      "rank": 1,
+      "tier_name": "Feast of Feasts",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Pascha (Resurrection of Christ), 'the feast of feasts'",
+          "canonical": "Easter",
+          "date": "movable (Sunday)"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "tier_name": "I. Great Feasts (cross in circle)",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Nativity of the Theotokos",
+          "canonical": "Nativity of Mary",
+          "date": "September 8"
+        },
+        {
+          "name": "Exaltation (Elevation) of the Cross",
+          "canonical": "Exaltation of the Cross",
+          "date": "September 14"
+        },
+        {
+          "name": "Presentation (Entry) of the Theotokos to the Temple",
+          "canonical": "Presentation of Mary",
+          "date": "November 21"
+        },
+        {
+          "name": "Nativity of Christ",
+          "canonical": "Christmas",
+          "date": "December 25"
+        },
+        {
+          "name": "Epiphany / Theophany (the Baptism of Christ)",
+          "canonical": "Epiphany",
+          "date": "January 6"
+        },
+        {
+          "name": "Presentation of Christ to the Temple (Meeting of the Lord)",
+          "canonical": "Presentation of the Lord",
+          "date": "February 2"
+        },
+        {
+          "name": "Annunciation",
+          "canonical": "Annunciation",
+          "date": "March 25"
+        },
+        {
+          "name": "Entry into Jerusalem (Palm Sunday)",
+          "canonical": "Palm Sunday",
+          "date": "Sunday before Pascha"
+        },
+        {
+          "name": "Ascension",
+          "canonical": "Ascension",
+          "date": "40th day of Pascha (Thursday)"
+        },
+        {
+          "name": "Pentecost",
+          "canonical": "Pentecost",
+          "date": "50th day of Pascha (Sunday)"
+        },
+        {
+          "name": "Transfiguration of Christ",
+          "canonical": "Transfiguration",
+          "date": "August 6"
+        },
+        {
+          "name": "Dormition of the Theotokos",
+          "canonical": "Assumption / Dormition of Mary",
+          "date": "August 15"
+        },
+        {
+          "name": "Circumcision of the Lord",
+          "canonical": "Circumcision of the Lord",
+          "date": "January 1"
+        },
+        {
+          "name": "Birth of St. John the Baptist and Forerunner",
+          "canonical": "Nativity of John the Baptist",
+          "date": "June 24"
+        },
+        {
+          "name": "Saints Peter and Paul",
+          "canonical": "Sts Peter and Paul",
+          "date": "June 29"
+        },
+        {
+          "name": "Beheading of St. John the Baptist",
+          "canonical": "Beheading of John the Baptist",
+          "date": "August 29"
+        },
+        {
+          "name": "Protection (Pokrov) of the Theotokos [Russian usage; not in OCA list]",
+          "canonical": "Protection of the Mother of God",
+          "date": "October 1"
+        },
+        {
+          "name": "All Sundays of the year",
+          "canonical": "Sunday (ordinary)",
+          "date": "weekly"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "tier_name": "II. Vigil Feasts (cross over half-circle)",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "St. John the Theologian (repose)",
+          "canonical": "St John the Apostle",
+          "date": "September 26"
+        },
+        {
+          "name": "St. John Chrysostom",
+          "canonical": "St John Chrysostom",
+          "date": "November 13"
+        },
+        {
+          "name": "St. Nicholas the Wonderworker",
+          "canonical": "St Nicholas",
+          "date": "December 6"
+        },
+        {
+          "name": "St. Euthymius",
+          "canonical": "St Euthymius the Great",
+          "date": "January 20"
+        },
+        {
+          "name": "Three Holy Hierarchs",
+          "canonical": "Three Holy Hierarchs",
+          "date": "January 30"
+        },
+        {
+          "name": "St. Herman of Alaska (glorification) [OCA]",
+          "canonical": "St Herman of Alaska",
+          "date": "August 9"
+        },
+        {
+          "name": "Patronal feast of a temple dedicated to a saint",
+          "canonical": "Patronal feast",
+          "date": "varies"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "tier_name": "III. Polyeleos Feasts (cross)",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "St. Gregory the Theologian (vigil optional)",
+          "canonical": "St Gregory the Theologian",
+          "date": "January 25"
+        },
+        {
+          "name": "Return of the relics of St. John Chrysostom",
+          "canonical": "Translation of the relics of St John Chrysostom",
+          "date": "January 27"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "tier_name": "IV. Great Doxology Feasts (three red dots)",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Beginning of the Indiction (church new year)",
+          "canonical": "Beginning of the Indiction",
+          "date": "September 1"
+        },
+        {
+          "name": "Synaxis of the Theotokos",
+          "canonical": "Synaxis of the Theotokos",
+          "date": "December 26"
+        },
+        {
+          "name": "Saturday of the Akathist",
+          "canonical": "Saturday of the Akathist",
+          "date": "5th Saturday of Great Lent"
+        },
+        {
+          "name": "Lazarus Saturday",
+          "canonical": "Lazarus Saturday",
+          "date": "Saturday before Palm Sunday"
+        },
+        {
+          "name": "Mid-Pentecost",
+          "canonical": "Mid-Pentecost",
+          "date": "25th day of Pascha (Wednesday)"
+        },
+        {
+          "name": "Monday of the Holy Spirit",
+          "canonical": "Monday of the Holy Spirit",
+          "date": "day after Pentecost"
+        },
+        {
+          "name": "Procession of the Venerable Wood of the Cross",
+          "canonical": "Procession of the Cross",
+          "date": "August 1"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "tier_name": "V. Six Stichera (three black dots)",
+      "ordered_within": false,
+      "feasts": []
+    },
+    {
+      "rank": 7,
+      "tier_name": "VI. Ordinary day (no sign)",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Ordinary day (lesser saint)",
+          "canonical": "Weekday (ordinary)",
+          "date": "any"
+        }
+      ]
+    }
+  ]
+}

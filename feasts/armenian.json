@@ -1,0 +1,135 @@
+{
+  "slug": "armenian",
+  "denomination": "Armenian Apostolic Church",
+  "family": "Oriental Orthodox",
+  "authority": {
+    "document": "Feast Days: a basic classification of the feasts and fasts of the Armenian Apostolic Church",
+    "issuer": "Eastern Prelacy of the Armenian Apostolic Church of America (Catholicosate of the Great House of Cilicia)",
+    "year": null,
+    "url": "https://armenianprelacy.org/feast-days/",
+    "section": "Major Feasts (Daghavar Doner); I. Dominical Feasts"
+  },
+  "binding": "customary",
+  "notes": "Tier 1 is the source's 'Major Feasts (Daghavar Doner)', the five Tabernacle feasts, given in calendar order (not ranked among themselves). January 6 is a single combined feast of the Nativity and Baptism (Theophany), so its canonical name covers both Christmas and Epiphany. Tier 2 lists the remaining 'Dominical Feasts' of the same page (feasts of Christ, of the Mother of God, of the Cross and of the Church); the page classifies rather than ranks them, and their placement below the Daghavar feasts is only implied by the label 'Major Feasts' - treat tier 2 vs tier 1 as an inference. The page's third category, feasts of saints (kept only on Mon/Tue/Thu/Sat, not in Eastertide), is not listed. The page cites Patriarch Torkom Koushagian, 'Saints and Feasts of the Armenian Church'. Other Armenian church sites (not armenianchurch.us, which was not retrieved) confirm the same five and add that the day after each is Merelotz (remembrance of the dead). The page's year-specific dates were replaced by the date rules it gives.",
+  "tiers": [
+    {
+      "rank": 1,
+      "tier_name": "Major Feasts (Daghavar Doner / Tabernacle feasts)",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Nativity (Christmas) and Epiphany (Theophany: Nativity and Baptism of Christ)",
+          "canonical": "Christmas / Epiphany (combined Armenian Theophany)",
+          "date": "January 6"
+        },
+        {
+          "name": "Easter - Resurrection",
+          "canonical": "Easter",
+          "date": "Sunday between March 22 and April 25"
+        },
+        {
+          "name": "Transfiguration (Vartavar)",
+          "canonical": "Transfiguration",
+          "date": "14 Sundays after Easter"
+        },
+        {
+          "name": "Assumption of the Holy Mother of God",
+          "canonical": "Assumption / Dormition of Mary",
+          "date": "Sunday closest to August 15"
+        },
+        {
+          "name": "Exaltation of the Holy Cross",
+          "canonical": "Exaltation of the Cross",
+          "date": "Sunday closest to September 14"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "tier_name": "Other Dominical Feasts",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Naming of our Lord Jesus Christ (8th day of Nativity)",
+          "canonical": "Circumcision of the Lord",
+          "date": "January 13"
+        },
+        {
+          "name": "Presentation of the Lord to the Temple",
+          "canonical": "Presentation of the Lord",
+          "date": "February 14"
+        },
+        {
+          "name": "Palm Sunday",
+          "canonical": "Palm Sunday",
+          "date": "Sunday before Easter"
+        },
+        {
+          "name": "Ascension",
+          "canonical": "Ascension",
+          "date": "40th day of Easter"
+        },
+        {
+          "name": "Pentecost",
+          "canonical": "Pentecost",
+          "date": "7 Sundays after Easter"
+        },
+        {
+          "name": "Annunciation",
+          "canonical": "Annunciation",
+          "date": "April 7"
+        },
+        {
+          "name": "Discovery of the Box (of the Mother of God)",
+          "canonical": "Discovery of the Box of the Mother of God",
+          "date": "5th Sunday after Pentecost"
+        },
+        {
+          "name": "Discovery of the Belt (of the Mother of God)",
+          "canonical": "Discovery of the Belt of the Mother of God",
+          "date": "2nd Sunday of the Assumption"
+        },
+        {
+          "name": "Birth of the Holy Virgin Mary",
+          "canonical": "Nativity of Mary",
+          "date": "September 8"
+        },
+        {
+          "name": "Presentation (of the Holy Mother of God) to the Temple",
+          "canonical": "Presentation of Mary",
+          "date": "November 21"
+        },
+        {
+          "name": "Conception of the Holy Virgin Mary by Anna",
+          "canonical": "Conception of Mary",
+          "date": "December 9"
+        },
+        {
+          "name": "Apparition of the Holy Cross",
+          "canonical": "Apparition of the Cross",
+          "date": "4th Sunday after Easter"
+        },
+        {
+          "name": "Holy Cross of Varak",
+          "canonical": "Holy Cross of Varak",
+          "date": "3rd Sunday of the Exaltation"
+        },
+        {
+          "name": "Discovery of the Cross",
+          "canonical": "Finding of the Cross",
+          "date": "7th Sunday of the Exaltation"
+        },
+        {
+          "name": "New Sunday",
+          "canonical": "Thomas Sunday",
+          "date": "1st Sunday after Easter"
+        },
+        {
+          "name": "Holy Echmiadzin",
+          "canonical": "Feast of Holy Etchmiadzin",
+          "date": "2nd Sunday after Pentecost"
+        }
+      ]
+    }
+  ]
+}

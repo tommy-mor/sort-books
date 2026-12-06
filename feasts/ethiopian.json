@@ -1,0 +1,120 @@
+{
+  "slug": "ethiopian",
+  "denomination": "Ethiopian Orthodox Tewahedo Church",
+  "family": "Oriental Orthodox",
+  "authority": {
+    "document": "Religious Holidays and Calendar",
+    "issuer": "Ethiopian Orthodox Tewahedo Church (ethiopianorthodox.org)",
+    "year": null,
+    "url": "https://www.ethiopianorthodox.org/english/calendar.html",
+    "section": "2. Festival: 'The feasts of our Lord are divided into 9 major and 9 minor feasts'"
+  },
+  "binding": "customary",
+  "notes": "Lists and numbering are exactly as the source gives them; the numbering is roughly narrative and is not a ranking by importance. The source gives no dates in these lists; dates shown are only those the same page gives elsewhere (Christmas Tahsas 29 / 7 Jan; Epiphany Ter 11 / 19 Jan) or its movable-feast rules. Oddities to know: (a) 'Gena' (the Nativity) appears among the MINOR feasts although Christmas is major feast no. 2, so its canonical name is kept distinct to avoid a contradiction on merge; (b) the source explains 'Ledete Simon' as the sinful woman anointing Jesus in Simon's house, whereas elsewhere the name is usually explained as Simeon / the Presentation in the Temple - not resolved; (c) 'Megabit Meskel' is given with no explanation (understood as the Megabit commemoration of the Cross - not verified from this page). The page also says the principal feasts include 33 feasts of St Mary, feasts of Apostles, Sunday, Saturday, angels, saints and martyrs, without ranking them against the Lord's feasts.",
+  "tiers": [
+    {
+      "rank": 1,
+      "tier_name": "Nine Major Feasts of the Lord",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "His conception",
+          "canonical": "Annunciation",
+          "date": "not given"
+        },
+        {
+          "name": "Christmas",
+          "canonical": "Christmas",
+          "date": "Tahsas 29 (January 7)"
+        },
+        {
+          "name": "Epiphany",
+          "canonical": "Epiphany",
+          "date": "Ter 11 (January 19)"
+        },
+        {
+          "name": "Transfiguration",
+          "canonical": "Transfiguration",
+          "date": "not given"
+        },
+        {
+          "name": "Palm Sunday or hosanna",
+          "canonical": "Palm Sunday",
+          "date": "Sunday before Easter"
+        },
+        {
+          "name": "Good Friday",
+          "canonical": "Good Friday",
+          "date": "Friday before Easter"
+        },
+        {
+          "name": "Easter",
+          "canonical": "Easter",
+          "date": "movable (Sunday)"
+        },
+        {
+          "name": "Ascension",
+          "canonical": "Ascension",
+          "date": "movable (Thursday)"
+        },
+        {
+          "name": "Pentecost",
+          "canonical": "Pentecost",
+          "date": "movable (Sunday)"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "tier_name": "Nine Minor Feasts of the Lord",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Sibket (preaching of the prophets that the Messiah will come)",
+          "canonical": "Sibket (Ethiopian Advent Sunday of the Prophets' Preaching)",
+          "date": "not given"
+        },
+        {
+          "name": "Brahan (our Lord having come into the world for its enlightenment)",
+          "canonical": "Brahan (Ethiopian Advent Sunday of Light)",
+          "date": "not given"
+        },
+        {
+          "name": "Nolwae (our Lord as 'Good Shepherd')",
+          "canonical": "Nolawi (Ethiopian Advent Sunday of the Good Shepherd)",
+          "date": "not given"
+        },
+        {
+          "name": "Gena (that our Lord was actually born)",
+          "canonical": "Gena (Ethiopian minor Nativity feast)",
+          "date": "not given"
+        },
+        {
+          "name": "Gizret, circumcision",
+          "canonical": "Circumcision of the Lord",
+          "date": "not given"
+        },
+        {
+          "name": "Kana ze Galilee (the Lord turned water into wine)",
+          "canonical": "Wedding at Cana",
+          "date": "not given"
+        },
+        {
+          "name": "Debra zeit (Mount of Olives; Second Advent)",
+          "canonical": "Debre Zeit (Mount of Olives Sunday in Lent)",
+          "date": "movable (Sunday in Lent)"
+        },
+        {
+          "name": "Megabit Meskel",
+          "canonical": "Megabit Meskel (Ethiopian March feast of the Cross)",
+          "date": "not given"
+        },
+        {
+          "name": "Ledete Simon (the sinful woman anointing the Lord in Simon's house, per source)",
+          "canonical": "Ledete Simon (Ethiopian feast)",
+          "date": "not given"
+        }
+      ]
+    }
+  ]
+}

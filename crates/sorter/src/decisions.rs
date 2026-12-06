@@ -18,7 +18,7 @@ use std::time::Duration;
 
 const ENDPOINT: &str = "https://openrouter.ai/api/alpha/decisions";
 pub const DEFAULT_MODEL: &str = "google/gemini-decision-1";
-/// Hard server limit: "must have between 1 and 1000 questions".
+/// Largest any provider accepts: Gemini says "must have between 1 and 1000 questions".
 pub const MAX_QUESTIONS: usize = 1000;
 const MAX_ATTEMPTS: u32 = 6;
 
@@ -29,6 +29,9 @@ pub struct Client {
     pub model: String,
     pub prompt: String,
     pub mirror: bool,
+    /// Questions per request. Gemini and Jev take 1000; other providers
+    /// cap lower (OpenAI 200, Liquid 128, Microsoft 64, …).
+    pub max_questions: usize,
 }
 
 /// One judged pair: `share_a` in (0, 1) for the pair's first item.
@@ -59,7 +62,7 @@ enum Failure {
 }
 
 impl Client {
-    pub fn from_env(model: &str, prompt: &str, mirror: bool) -> Result<Self, String> {
+    pub fn from_env(model: &str, prompt: &str, mirror: bool, max_questions: usize) -> Result<Self, String> {
         let _ = dotenvy::dotenv();
         let key = std::env::var("OPENROUTER_KEY")
             .or_else(|_| std::env::var("OPENROUTER_API_KEY"))
@@ -71,14 +74,14 @@ impl Client {
             .timeout(Duration::from_secs(180))
             .build()
             .map_err(|e| format!("build HTTP client: {e}"))?;
-        Ok(Client { http, key, model: model.to_string(), prompt: prompt.to_string(), mirror })
+        Ok(Client { http, key, model: model.to_string(), prompt: prompt.to_string(), mirror, max_questions: max_questions.clamp(2, MAX_QUESTIONS) })
     }
 
     pub fn pairs_per_request(&self) -> usize {
         if self.mirror {
-            MAX_QUESTIONS / 2
+            self.max_questions / 2
         } else {
-            MAX_QUESTIONS
+            self.max_questions
         }
     }
 

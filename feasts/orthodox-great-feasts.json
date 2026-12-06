@@ -1,0 +1,95 @@
+{
+  "slug": "orthodox-great-feasts",
+  "denomination": "Eastern Orthodox Church (Orthodox Church in America catechetical text)",
+  "family": "Eastern Orthodox",
+  "authority": {
+    "document": "The Orthodox Faith, vol. II Worship: The Church Year",
+    "issuer": "Orthodox Church in America (Fr. Thomas Hopko)",
+    "year": null,
+    "url": "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-year/church-year",
+    "section": "The Church Year"
+  },
+  "binding": "customary",
+  "notes": "OCA text: 'Easter is not counted among the twelve major feasts of the Church since it is considered by itself as the feast of feasts.' The Twelve are not ordered among themselves by this source (listed here in church-year order starting 1 September; dates are church-calendar dates, +13 days civil for Old Calendar churches). Cross-checked with Wikipedia 'Great feasts in the Eastern Orthodox Church' and OrthodoxWiki 'Great Feasts'. goarch.org returned HTTP 403, so the Greek Archdiocese wording was not verified directly. Publication year of the OCA text not verified. For rank below/within the Twelve see orthodox-typikon-slavic.json and orthodox-antiochian-classes.json.",
+  "tiers": [
+    {
+      "rank": 1,
+      "tier_name": "Feast of Feasts",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Pascha (Resurrection of Christ), 'the feast of feasts'",
+          "canonical": "Easter",
+          "date": "movable (Sunday)"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "tier_name": "The Twelve Great Feasts",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Nativity of the Theotokos",
+          "canonical": "Nativity of Mary",
+          "date": "September 8"
+        },
+        {
+          "name": "Exaltation (Elevation) of the Cross",
+          "canonical": "Exaltation of the Cross",
+          "date": "September 14"
+        },
+        {
+          "name": "Presentation (Entry) of the Theotokos to the Temple",
+          "canonical": "Presentation of Mary",
+          "date": "November 21"
+        },
+        {
+          "name": "Nativity of Christ",
+          "canonical": "Christmas",
+          "date": "December 25"
+        },
+        {
+          "name": "Epiphany / Theophany (the Baptism of Christ)",
+          "canonical": "Epiphany",
+          "date": "January 6"
+        },
+        {
+          "name": "Presentation of Christ to the Temple (Meeting of the Lord)",
+          "canonical": "Presentation of the Lord",
+          "date": "February 2"
+        },
+        {
+          "name": "Annunciation",
+          "canonical": "Annunciation",
+          "date": "March 25"
+        },
+        {
+          "name": "Entry into Jerusalem (Palm Sunday)",
+          "canonical": "Palm Sunday",
+          "date": "Sunday before Pascha"
+        },
+        {
+          "name": "Ascension",
+          "canonical": "Ascension",
+          "date": "40th day of Pascha (Thursday)"
+        },
+        {
+          "name": "Pentecost",
+          "canonical": "Pentecost",
+          "date": "50th day of Pascha (Sunday)"
+        },
+        {
+          "name": "Transfiguration of Christ",
+          "canonical": "Transfiguration",
+          "date": "August 6"
+        },
+        {
+          "name": "Dormition of the Theotokos",
+          "canonical": "Assumption / Dormition of Mary",
+          "date": "August 15"
+        }
+      ]
+    }
+  ]
+}

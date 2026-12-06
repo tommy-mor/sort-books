@@ -1,0 +1,32 @@
+{
+  "slug": "adventist",
+  "denomination": "Seventh-day Adventist Church",
+  "family": "Restorationist",
+  "authority": {
+    "document": "28 Fundamental Beliefs of Seventh-day Adventists",
+    "issuer": "General Conference of Seventh-day Adventists",
+    "year": 2015,
+    "url": "https://szu.adventist.org/wp-content/uploads/2016/04/28_Beliefs.pdf",
+    "section": "Fundamental Belief 20, The Sabbath",
+    "quote": "The fourth commandment of God's unchangeable law requires the observance of this seventh-day Sabbath as the day of rest, worship, and ministry in harmony with the teaching and practice of Jesus, the Lord of the Sabbath."
+  },
+  "binding": "normative",
+  "notes": "Quote verified from a church-hosted PDF of the Fundamental Beliefs (a division site; adventist.org itself blocked automated fetches). Year 2015 is the last General Conference Session revision of the Fundamental Beliefs (from memory; the PDF's edition date was not checked). The belief continues: \"Joyful observance of this holy time from evening to evening, sunset to sunset, is a celebration of God's creative and redemptive acts.\" There is NO voted General Conference statement on Christmas or Easter. The nearest thing is an article by Angel Manuel Rodriguez, then director of the General Conference's Biblical Research Institute, republished on the North American Division's official site (https://www.nadadventist.org/news/should-adventists-celebrate-christmas): \"Adventists are not, nor should we be, against Christmas. ... However, since this festivity is not ordained by Scripture, we don't consider it to be binding on believers. We recognize only one holy day, the Sabbath; and we keep it holy in obedience to our Creator and Redeemer.\" and \"we should leave this matter to the conscience of each individual.\" So Christmas and Easter are neither ranked nor rejected: they are non-binding and left to conscience. A BRI 'Note about Easter' exists but could not be fetched. The 'rejected' entry reflects the church's well-known denial that Sunday is the Sabbath; Fundamental Belief 20 itself does not mention Sunday, so treat that entry as doctrinal consequence, not a quoted abolition.",
+  "tiers": [
+    {
+      "rank": 1,
+      "tier_name": "The only holy day",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "the seventh-day Sabbath",
+          "canonical": "Sabbath (Saturday)",
+          "date": "weekly, Friday sunset to Saturday sunset"
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    "Sunday (ordinary) as the Sabbath"
+  ]
+}

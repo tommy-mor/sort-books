@@ -1,0 +1,85 @@
+{
+  "slug": "catholic-canon1246",
+  "denomination": "Roman Catholic (Latin Church)",
+  "family": "Catholic",
+  "authority": {
+    "document": "Code of Canon Law (Codex Iuris Canonici)",
+    "issuer": "Pope John Paul II",
+    "year": 1983,
+    "url": "https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann1244-1253_en.html",
+    "section": "can. 1246 §1"
+  },
+  "binding": "normative",
+  "notes": "Holy days of obligation, NOT a liturgical ranking. The canon calls Sunday 'the primordial holy day of obligation' and then says 'The following days must also be observed', listing ten days; these two statements are modelled as two tiers. The ten days are given in the canon's order (array order = the canon's order; ordered_within is false because the canon does not say that an earlier-listed day outranks a later one, and all ten bind equally). Names are verbatim from the vatican.va English text; dates are not in the canon and are the General Roman Calendar dates. Can. 1246 §2 lets a conference of bishops, with prior approval of the Apostolic See, suppress some of these or transfer them to a Sunday, so the list actually binding differs by country. Easter and Pentecost are not named because they always fall on Sunday.",
+  "tiers": [
+    {
+      "rank": 1,
+      "tier_name": "Sunday, 'the primordial holy day of obligation'",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Sunday",
+          "canonical": "Sunday (ordinary)",
+          "date": "every Sunday"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "tier_name": "Other days that 'must also be observed' (in the canon's listing order)",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "the Nativity of our Lord Jesus Christ",
+          "canonical": "Christmas",
+          "date": "25 December"
+        },
+        {
+          "name": "the Epiphany",
+          "canonical": "Epiphany",
+          "date": "6 January"
+        },
+        {
+          "name": "the Ascension",
+          "canonical": "Ascension",
+          "date": "Thursday, 40th day of Easter"
+        },
+        {
+          "name": "the Body and Blood of Christ",
+          "canonical": "Corpus Christi",
+          "date": "Thursday after Trinity Sunday"
+        },
+        {
+          "name": "Holy Mary the Mother of God",
+          "canonical": "Mary, Mother of God",
+          "date": "1 January"
+        },
+        {
+          "name": "her Immaculate Conception",
+          "canonical": "Immaculate Conception",
+          "date": "8 December"
+        },
+        {
+          "name": "her Assumption",
+          "canonical": "Assumption / Dormition of Mary",
+          "date": "15 August"
+        },
+        {
+          "name": "Saint Joseph",
+          "canonical": "St Joseph",
+          "date": "19 March"
+        },
+        {
+          "name": "Saint Peter and Saint Paul the Apostles",
+          "canonical": "Sts Peter and Paul",
+          "date": "29 June"
+        },
+        {
+          "name": "All Saints",
+          "canonical": "All Saints",
+          "date": "1 November"
+        }
+      ]
+    }
+  ]
+}

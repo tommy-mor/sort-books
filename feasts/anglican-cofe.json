@@ -1,0 +1,293 @@
+{
+  "slug": "anglican-cofe",
+  "denomination": "Church of England",
+  "family": "Anglican",
+  "authority": {
+    "document": "Common Worship: Services and Prayers for the Church of England - Rules to Order the Christian Year",
+    "issuer": "Church of England (General Synod / Archbishops' Council)",
+    "year": 2000,
+    "url": "https://www.churchofengland.org/liturgy/common-worship/rules",
+    "section": "Rules to Order the Christian Year (Sundays; Principal Feasts; Other Principal Holy Days; Eastertide; Festivals; Local Celebrations; Lesser Festivals; Commemorations)"
+  },
+  "binding": "normative",
+  "notes": "Lists and rules read from the official churchofengland.org text as served in Dec 2026 (it includes the later-added Festival 'Creation in Christ'; original publication 2000). The source names Principal Feasts and 'Other Principal Holy Days' as two headings but gives both the same status ('may not be displaced by any other celebration'), so they are merged into one rank-1 tier here: the first 9 entries are the Principal Feasts, the last 3 (Ash Wednesday, Maundy Thursday, Good Friday) are the Other Principal Holy Days. The source does not rank feasts within any tier (lists are in calendar order). Ranks 2-4 are derived from the stated rules, not from a numbered table: Festivals 'may not be celebrated on Sundays in Advent, Lent or Eastertide' (so those Sundays outrank Festivals) but on other Sundays a Festival 'is always to be observed' and may be kept on the Sunday or the first available day after (so Festivals are placed above ordinary Sundays, though displacement of the Sunday is optional). The Baptism of Christ, Creation in Christ and Christ the King are themselves Sundays. Lesser Festivals are normally omitted when they fall on a Principal Feast, Holy Day, Festival or Sunday. Not encoded: no saint's day may be celebrated in Easter Week; Corpus Christi (Thursday after Trinity) 'may be kept as a Festival' and then displaces another Festival on that day; a patronal or dedication festival is kept locally as a Festival or as a Principal Feast; the Annunciation is the one Principal Feast that is transferred off a Sunday and out of Holy Week/Easter Week.",
+  "tiers": [
+    {
+      "rank": 1,
+      "tier_name": "Principal Feasts and other Principal Holy Days",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Christmas Day",
+          "canonical": "Christmas",
+          "date": "25 December"
+        },
+        {
+          "name": "The Epiphany",
+          "canonical": "Epiphany",
+          "date": "6 January"
+        },
+        {
+          "name": "The Presentation of Christ in the Temple",
+          "canonical": "Presentation of the Lord",
+          "date": "2 February"
+        },
+        {
+          "name": "The Annunciation of Our Lord to the Blessed Virgin Mary",
+          "canonical": "Annunciation",
+          "date": "25 March"
+        },
+        {
+          "name": "Easter Day",
+          "canonical": "Easter",
+          "date": "movable"
+        },
+        {
+          "name": "Ascension Day",
+          "canonical": "Ascension",
+          "date": "movable"
+        },
+        {
+          "name": "Pentecost (Whit Sunday)",
+          "canonical": "Pentecost",
+          "date": "movable"
+        },
+        {
+          "name": "Trinity Sunday",
+          "canonical": "Trinity Sunday",
+          "date": "movable"
+        },
+        {
+          "name": "All Saints' Day",
+          "canonical": "All Saints",
+          "date": "1 November"
+        },
+        {
+          "name": "Ash Wednesday",
+          "canonical": "Ash Wednesday",
+          "date": "movable"
+        },
+        {
+          "name": "Maundy Thursday",
+          "canonical": "Maundy Thursday",
+          "date": "movable"
+        },
+        {
+          "name": "Good Friday",
+          "canonical": "Good Friday",
+          "date": "movable"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "tier_name": "Sundays in Advent, Lent and Eastertide",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Sundays of Advent",
+          "canonical": "Sunday of Advent",
+          "date": "movable"
+        },
+        {
+          "name": "Sundays of Lent",
+          "canonical": "Sunday of Lent",
+          "date": "movable"
+        },
+        {
+          "name": "Sundays of Eastertide",
+          "canonical": "Sunday of Easter season",
+          "date": "movable"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "tier_name": "Festivals",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "The Naming and Circumcision of Jesus",
+          "canonical": "Holy Name of Jesus",
+          "date": "1 January"
+        },
+        {
+          "name": "The Baptism of Christ",
+          "canonical": "Baptism of the Lord",
+          "date": "First Sunday of Epiphany (Second when 6 January is a Sunday)"
+        },
+        {
+          "name": "The Conversion of Paul",
+          "canonical": "Conversion of St Paul",
+          "date": "25 January"
+        },
+        {
+          "name": "Joseph of Nazareth",
+          "canonical": "St Joseph",
+          "date": "19 March"
+        },
+        {
+          "name": "George, Martyr, Patron of England",
+          "canonical": "St George",
+          "date": "23 April"
+        },
+        {
+          "name": "Mark the Evangelist",
+          "canonical": "St Mark",
+          "date": "25 April"
+        },
+        {
+          "name": "Philip and James, Apostles",
+          "canonical": "Sts Philip and James",
+          "date": "1 May"
+        },
+        {
+          "name": "Matthias the Apostle",
+          "canonical": "St Matthias",
+          "date": "14 May"
+        },
+        {
+          "name": "The Visit of the Blessed Virgin Mary to Elizabeth",
+          "canonical": "Visitation of Mary",
+          "date": "31 May"
+        },
+        {
+          "name": "Barnabas the Apostle",
+          "canonical": "St Barnabas",
+          "date": "11 June"
+        },
+        {
+          "name": "The Birth of John the Baptist",
+          "canonical": "Nativity of St John the Baptist",
+          "date": "24 June"
+        },
+        {
+          "name": "Peter and Paul, Apostles",
+          "canonical": "Sts Peter and Paul",
+          "date": "29 June"
+        },
+        {
+          "name": "Thomas the Apostle",
+          "canonical": "St Thomas the Apostle",
+          "date": "3 July"
+        },
+        {
+          "name": "Mary Magdalene",
+          "canonical": "St Mary Magdalene",
+          "date": "22 July"
+        },
+        {
+          "name": "James the Apostle",
+          "canonical": "St James the Greater",
+          "date": "25 July"
+        },
+        {
+          "name": "The Transfiguration of Our Lord",
+          "canonical": "Transfiguration",
+          "date": "6 August"
+        },
+        {
+          "name": "The Blessed Virgin Mary",
+          "canonical": "Assumption / Dormition of Mary",
+          "date": "15 August (may be kept 8 September)"
+        },
+        {
+          "name": "Bartholomew the Apostle",
+          "canonical": "St Bartholomew",
+          "date": "24 August"
+        },
+        {
+          "name": "Creation in Christ",
+          "canonical": "Creation in Christ",
+          "date": "First Sunday in September"
+        },
+        {
+          "name": "Holy Cross Day",
+          "canonical": "Exaltation of the Holy Cross",
+          "date": "14 September"
+        },
+        {
+          "name": "Matthew, Apostle and Evangelist",
+          "canonical": "St Matthew",
+          "date": "21 September"
+        },
+        {
+          "name": "Michael and All Angels",
+          "canonical": "St Michael and All Angels / Archangels",
+          "date": "29 September"
+        },
+        {
+          "name": "Luke the Evangelist",
+          "canonical": "St Luke",
+          "date": "18 October"
+        },
+        {
+          "name": "Simon and Jude, Apostles",
+          "canonical": "Sts Simon and Jude",
+          "date": "28 October"
+        },
+        {
+          "name": "Christ the King",
+          "canonical": "Christ the King",
+          "date": "Sunday next before Advent"
+        },
+        {
+          "name": "Andrew the Apostle",
+          "canonical": "St Andrew",
+          "date": "30 November"
+        },
+        {
+          "name": "Stephen, Deacon, First Martyr",
+          "canonical": "St Stephen",
+          "date": "26 December"
+        },
+        {
+          "name": "John, Apostle and Evangelist",
+          "canonical": "St John the Evangelist",
+          "date": "27 December"
+        },
+        {
+          "name": "The Holy Innocents",
+          "canonical": "Holy Innocents",
+          "date": "28 December"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "tier_name": "Other Sundays (of Christmas, of Epiphany, before Lent, after Trinity, before Advent)",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Sundays outside Advent, Lent and Eastertide",
+          "canonical": "Sunday (ordinary)",
+          "date": "movable (weekly)"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "tier_name": "Lesser Festivals",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Lesser Festivals (listed in the Calendar)",
+          "canonical": "Lesser Festivals",
+          "date": "various"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "tier_name": "Commemorations",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Commemorations (listed in the Calendar)",
+          "canonical": "Commemorations",
+          "date": "various"
+        }
+      ]
+    }
+  ]
+}

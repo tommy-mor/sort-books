@@ -1,0 +1,60 @@
+{
+  "slug": "eastern-catholic-cceo880",
+  "denomination": "Eastern Catholic Churches (all Churches sui iuris in common)",
+  "family": "Catholic",
+  "authority": {
+    "document": "Code of Canons of the Eastern Churches (Codex Canonum Ecclesiarum Orientalium)",
+    "issuer": "Pope John Paul II",
+    "year": 1990,
+    "url": "https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html",
+    "section": "can. 880 §3"
+  },
+  "binding": "normative",
+  "notes": "Holy days of obligation common to all Eastern Catholic Churches, NOT a liturgical ranking; this is the Eastern counterpart of Latin can. 1246. Verified from the Latin text on vatican.va: 'Dies festi de praecepto omnibus Ecclesiis orientalibus communes, praeter dies dominicos, sunt dies Nativitatis Domini Nostri Iesu Christi, Epiphaniae, Ascensionis, Dormitionis Sanctae Dei Genitricis Mariae ac dies Sanctorum Apostolorum Petri et Pauli'. 'name' fields are the Latin phrases; the English canonical names are my translation. Sundays ('praeter dies dominicos') are modelled as tier 1 by analogy with can. 1246 CIC, though CCEO 880 does not itself rank Sunday above the others. The five days are in the canon's listing order; ordered_within is false because the canon does not assert that order as precedence. Dates are not in the canon and differ between Churches and calendars (Julian/Gregorian); those given are the usual Byzantine fixed dates. Particular law of each Church sui iuris, approved by the Apostolic See, may suppress or transfer some of these. I did not find a readily available official Eastern Catholic (e.g. Ukrainian Greek Catholic / Ruthenian typikon) table of feast ranks, so no such liturgical ranking file was written.",
+  "tiers": [
+    {
+      "rank": 1,
+      "tier_name": "Sundays (dies dominici)",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "dies dominici",
+          "canonical": "Sunday (ordinary)",
+          "date": "every Sunday"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "tier_name": "Holy days of obligation common to all Eastern Churches (in the canon's listing order)",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "Nativitas Domini Nostri Iesu Christi",
+          "canonical": "Christmas",
+          "date": "25 December"
+        },
+        {
+          "name": "Epiphania",
+          "canonical": "Epiphany",
+          "date": "6 January"
+        },
+        {
+          "name": "Ascensio",
+          "canonical": "Ascension",
+          "date": "Thursday, 40th day of Easter"
+        },
+        {
+          "name": "Dormitio Sanctae Dei Genitricis Mariae",
+          "canonical": "Assumption / Dormition of Mary",
+          "date": "15 August"
+        },
+        {
+          "name": "Sancti Apostoli Petrus et Paulus",
+          "canonical": "Sts Peter and Paul",
+          "date": "29 June"
+        }
+      ]
+    }
+  ]
+}

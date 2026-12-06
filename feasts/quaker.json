@@ -1,0 +1,23 @@
+{
+  "slug": "quaker",
+  "denomination": "Religious Society of Friends (Quakers)",
+  "family": "Quaker",
+  "authority": {
+    "document": "An Apology for the True Christian Divinity",
+    "issuer": "Robert Barclay (the classic doctrinal exposition of early Friends)",
+    "year": 1678,
+    "url": "http://www.qhpress.org/texts/barclay/apology/prop11.html",
+    "section": "Proposition XI, Concerning Worship, end of section III",
+    "quote": "only these times being appointed for outward conveniency we may not therefore think with the Papists that these days are holy, and lead people into a superstitious observation of them, being persuaded that all days are alike holy in the sight of God."
+  },
+  "binding": "customary",
+  "notes": "Quote verified from the Quaker Heritage Press text. Barclay continues in section IV: \"we know no moral obligation by the fourth command or elsewhere to keep the first day of the week more as any other, or any holiness inherent in it\", yet because \"the apostles and primitive Christians did use the first day of the week for these purposes: we find ourselves sufficiently moved for these causes to do so also\". So Friends meet on First Day for convenience while denying that it or any day is holy: there is NO ranked feast at all, and the tiers list is empty by design (do not read First Day as a rank-1 feast). The Apology is an individual's work, not a creed; Friends have no binding creed, hence 'customary'. Modern official text: Britain Yearly Meeting's book of discipline, Quaker Faith & Practice 27.42 (https://qfp.quaker.org.uk/passage/27-42/, an extract by Janet Scott, 1994): \"Another testimony held by early Friends was that against the keeping of 'times and seasons'. We might understand this as part of the conviction that all of life is sacramental; that since all times are therefore holy, no time should be marked out as more holy; that what God has done for us should always be remembered and not only on the occasions named Christmas, Easter and Pentecost. This is a testimony which seems to be dying of neglect. Many Friends, involved with family and the wider society, keep Christmas\". Programmed/evangelical Friends churches commonly keep Christmas and Easter; no yearly meeting's position other than Britain's was checked.",
+  "tiers": [],
+  "rejected": [
+    "ALL holy days",
+    "Christmas",
+    "Easter",
+    "Pentecost",
+    "Sunday (ordinary) as a holy day"
+  ]
+}
