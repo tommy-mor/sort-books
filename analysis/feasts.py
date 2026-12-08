@@ -8,7 +8,7 @@ SKIP=re.compile(r"^(Proper |Indult |III class|Commemorations|Lesser Festivals|Ob
 FAM_N={"Catholic":1390,"Eastern Orthodox":220,"Oriental Orthodox":60,"Church of the East":0.4,"Anglican":85,"Lutheran":75,"Methodist":80,"Reformed":75,"Baptist":100,"Restorationist":50,"Moravian":1,"Adventist":22,"Quaker":0.4}
 canon=lambda c: ALIAS.get(c,c)
 L=[]
-for f in sorted(glob.glob('feasts/*.json')):
+for f in sorted(glob.glob('feasts/[a-z]*.json')):
     d=json.load(open(f)); tiers=[]
     for t in sorted(d['tiers'],key=lambda t:t['rank']):
         fs=[canon(x['canonical']) for x in t['feasts'] if not SKIP.match(x['canonical'])]
