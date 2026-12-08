@@ -623,6 +623,15 @@
    }
   },
   {
+   "slug": "local-churches",
+   "fam": "Local Churches",
+   "pos": {
+    "Sunday (ordinary)": 0,
+    "Christmas": 1,
+    "Easter": 1
+   }
+  },
+  {
    "slug": "lutheran-elca",
    "fam": "Lutheran",
    "pos": {

@@ -5,7 +5,7 @@ ALIAS={"All Saints' Day":"All Saints","Circumcision of Christ":"Circumcision of 
 "Holy Thursday":"Maundy Thursday","Easter Vigil":"Holy Saturday / Easter Vigil","Octave Day of Christmas (1 January)":"Circumcision of the Lord","St John the Apostle":"St John the Evangelist",
 "Pentecost Monday":"Monday of the Holy Spirit","Second day of Christmas (St Stephen's Day)":"St Stephen","Christmas / Epiphany (combined Armenian Theophany)":"Epiphany"}
 SKIP=re.compile(r"^(Proper |Indult |III class|Commemorations|Lesser Festivals|Obligatory mem|Optional mem|Various Occ|Denominational|Patronal)")
-FAM_N={"Catholic":1390,"Eastern Orthodox":220,"Oriental Orthodox":60,"Church of the East":0.4,"Anglican":85,"Lutheran":75,"Methodist":80,"Reformed":75,"Baptist":100,"Restorationist":50,"Moravian":1,"Adventist":22,"Quaker":0.4}
+FAM_N={"Catholic":1390,"Eastern Orthodox":220,"Oriental Orthodox":60,"Church of the East":0.4,"Anglican":85,"Lutheran":75,"Methodist":80,"Reformed":75,"Baptist":100,"Restorationist":50,"Moravian":1,"Adventist":22,"Quaker":0.4,"Local Churches":1}
 canon=lambda c: ALIAS.get(c,c)
 L=[]
 for f in sorted(glob.glob('feasts/[a-z]*.json')):

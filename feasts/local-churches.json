@@ -1,0 +1,33 @@
+{
+  "slug": "local-churches",
+  "denomination": "The local churches (ministry of Watchman Nee and Witness Lee; 'the Lord's recovery')",
+  "family": "Local Churches",
+  "authority": {
+    "document": "The Basic Revelation in the Holy Scriptures",
+    "issuer": "Witness Lee (Living Stream Ministry, Anaheim); messages given in 1983. The local churches have no creed or synod; Lee's published ministry is the nearest thing to a common standard.",
+    "year": 1983,
+    "url": "https://www.ministrysamples.org/excerpts/THE-REALITY-OF-THE-KINGDOM-OF-THE-HEAVENS.HTML",
+    "section": "Chapter 7, 'The Reality of the Kingdom of the Heavens' / 'The Appearance of the Kingdom of the Heavens'",
+    "quote": "Christmas is an example of this leaven. [...] Easter is another example of leaven."
+  },
+  "binding": "customary",
+  "notes": "Both quoted sentences were read on the Living Stream Ministry excerpt page (verified). The same passage says 'Christmas actually has nothing to do with Christ or the church' and 'As Christians we thank the Lord for His resurrection, but Easter, a \"Christian holiday\" of pagan origin and filled with pagan practices, is leaven.' The passage teaches; it does not legislate, so 'rejected' records the teaching and the prevailing practice, not a rule. The single tier is NOT from this text: that the local churches gather on the Lord's Day around the Lord's table (weekly breaking of bread) is general knowledge of the tradition, supported second-hand by the description 'worship centered around the Lord's Supper' (Wikipedia, 'Local churches (affiliation)', citing Miller 2009). The 1978 booklet 'The Beliefs and Practices of the Local Churches' was checked (sections on the church life and the Christian life) and says nothing about a calendar, the Lord's Day or holidays; it says only 'we usually have meetings several times a week'. Only Christmas and Easter are listed as rejected because only they are named in the source; the tradition keeps no church year at all, but no text was found that says so in general terms. Year is that of the messages as listed in the Collected Works of Witness Lee, 1983, vol. 3. Membership estimates range from 500,000 to 2,000,000 worldwide.",
+  "tiers": [
+    {
+      "rank": 1,
+      "tier_name": "The Lord's Day (the Lord's table meeting)",
+      "ordered_within": false,
+      "feasts": [
+        {
+          "name": "the Lord's Day / the Lord's table meeting",
+          "canonical": "Sunday (ordinary)",
+          "date": "every Sunday"
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    "Christmas",
+    "Easter"
+  ]
+}

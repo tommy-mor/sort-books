@@ -66,7 +66,7 @@ texture width.
 
 ## Which denomination are the models?
 
-- `feasts/` — 37 official rankings of Christian feasts (one JSON per list, with the
+- `feasts/` — 38 official rankings of Christian feasts (one JSON per list, with the
   authority, section, URL and notes on anything unverified). `analysis/feasts.py`
   turns them into 2:1 pairwise votes and merges them with rank centrality
   (`feasts/_merged.json`).
